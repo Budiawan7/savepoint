@@ -14,7 +14,7 @@
             "iconUrl": "9d3c9dede6c965503871536ab0de801621a72dc7.jpg",
             "iconGrayUrl": "901003c28cccbe1ac5e2fae88babe77b849e5bc9.jpg",
             "hidden": true,
-            "globalPct": 84.7
+            "globalPct": 84.8
         },
         {
             "apiName": "NEW_ACHIEVEMENT_1_1",
@@ -36,7 +36,7 @@
             "iconUrl": "b087b2815853790004e155b552afc79b46e17f26.jpg",
             "iconGrayUrl": "707615db4a82f62bb26fa28e7b51ac0838ddccf6.jpg",
             "hidden": true,
-            "globalPct": 63.7
+            "globalPct": 63.8
         },
         {
             "apiName": "NEW_ACHIEVEMENT_1_3",
@@ -201,7 +201,7 @@
             "iconUrl": "b10e1ccad406f7391eb3d77c5dc61d57ec8542a5.jpg",
             "iconGrayUrl": "0c04bfa27f8b63e599c60a62207dbebe13274982.jpg",
             "hidden": true,
-            "globalPct": 41.8
+            "globalPct": 41.9
         },
         {
             "apiName": "NEW_ACHIEVEMENT_1_18",
@@ -245,7 +245,7 @@
             "iconUrl": "2545d77b22181453f41e166b7b736156c12b0505.jpg",
             "iconGrayUrl": "a0ce88d4e8519728f826d19bc156720c75dd80ad.jpg",
             "hidden": false,
-            "globalPct": 31.6
+            "globalPct": 31.7
         },
         {
             "apiName": "NEW_ACHIEVEMENT_1_22",
@@ -267,7 +267,7 @@
             "iconUrl": "231e55f1cb403f7dd1a945a5ef9b714e7c4be782.jpg",
             "iconGrayUrl": "0cf6083df9394f9a32a22fd944ac68049acd2c8c.jpg",
             "hidden": false,
-            "globalPct": 31.6
+            "globalPct": 31.7
         },
         {
             "apiName": "NEW_ACHIEVEMENT_1_24",
@@ -344,7 +344,7 @@
             "iconUrl": "feafc3cdddc2cd64817ce654bc84fb8f029e8f1d.jpg",
             "iconGrayUrl": "c9619e7f6ae94a6d58ec07e8486ed184c37625ac.jpg",
             "hidden": false,
-            "globalPct": 17.4
+            "globalPct": 17.5
         },
         {
             "apiName": "NEW_ACHIEVEMENT_1_31",
@@ -377,7 +377,7 @@
             "iconUrl": "1c875a8eec69d1f1f1e4d22ab8b03d04e620601d.jpg",
             "iconGrayUrl": "59b19a712b3ae4c9bea1a1093ca5f284a34add83.jpg",
             "hidden": false,
-            "globalPct": 8.2
+            "globalPct": 8.3
         },
         {
             "apiName": "NEW_ACHIEVEMENT_2_2",

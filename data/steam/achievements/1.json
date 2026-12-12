@@ -3,6 +3,26 @@
         {
             "appId": 4001890,
             "gameName": "How to Fish",
+            "apiName": "A10_EatMiniBoss",
+            "displayName": "Competitive eating",
+            "description": "Eat a mini-boss",
+            "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4001890/09cd177f7515ba9d693b6c2ebf7ed8bc2794b4d9.jpg",
+            "unlockedAt": "2026-12-12T14:10:49.000Z",
+            "globalPct": 24.8
+        },
+        {
+            "appId": 4001890,
+            "gameName": "How to Fish",
+            "apiName": "A06_FlyingBoat",
+            "displayName": "I'm the bird now",
+            "description": "Make the boat fly",
+            "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4001890/bc58e071e58ac9e5ca2797f2969fadcdec9fb038.jpg",
+            "unlockedAt": "2026-12-12T14:04:43.000Z",
+            "globalPct": 33.9
+        },
+        {
+            "appId": 4001890,
+            "gameName": "How to Fish",
             "apiName": "A12_360Noscope",
             "displayName": "360 no scope",
             "description": "Kill a creature with a 360 no scope",
@@ -78,7 +98,7 @@
             "description": "Find money in a bottle",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4001890/05b417a939ac2c4e6ddcece2a3e694b59b4e7a45.jpg",
             "unlockedAt": "2026-12-12T12:15:06.000Z",
-            "globalPct": 19.5
+            "globalPct": 19.6
         },
         {
             "appId": 4001890,
@@ -178,7 +198,7 @@
             "description": "Earn your first euro",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4001890/ec4cf0382f82ce1b2a603c436c6e388316bd02ce.jpg",
             "unlockedAt": "2026-12-11T12:59:56.000Z",
-            "globalPct": 23.3
+            "globalPct": 23.5
         },
         {
             "appId": 4001890,
@@ -608,7 +628,7 @@
             "description": "Completely reassemble a five-piece Relic.",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3017860/1c875a8eec69d1f1f1e4d22ab8b03d04e620601d.jpg",
             "unlockedAt": "2026-11-29T14:13:49.000Z",
-            "globalPct": 8.2
+            "globalPct": 8.3
         },
         {
             "appId": 3017860,
@@ -618,7 +638,7 @@
             "description": "Acquire the Chain Spear.",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3017860/feafc3cdddc2cd64817ce654bc84fb8f029e8f1d.jpg",
             "unlockedAt": "2026-11-28T23:32:31.000Z",
-            "globalPct": 17.4
+            "globalPct": 17.5
         },
         {
             "appId": 1663850,

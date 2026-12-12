@@ -2028,7 +2028,7 @@
             "description": "Acquire all Demonic Essence ammo upgrades.",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3017860/2545d77b22181453f41e166b7b736156c12b0505.jpg",
             "unlockedAt": "2026-06-26T14:58:45.000Z",
-            "globalPct": 31.6
+            "globalPct": 31.7
         },
         {
             "appId": 3017860,
@@ -2098,7 +2098,7 @@
             "description": "Acquire all Demonic Essence Health upgrades.",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3017860/231e55f1cb403f7dd1a945a5ef9b714e7c4be782.jpg",
             "unlockedAt": "2026-06-26T12:56:54.000Z",
-            "globalPct": 31.6
+            "globalPct": 31.7
         },
         {
             "appId": 3017860,

@@ -1,5 +1,5 @@
 {
-"metadata": {"generatedAt":"2026-12-12T14:06:34.325Z","year":2026,"count":816},
+"metadata": {"generatedAt":"2026-12-12T19:34:29.184Z","year":2026,"count":818},
 "unlocks": [
 {"t":"2026-01-01T09:33:28Z","g":1151340,"a":"ACHIEVEMENT_6","n":"Recruitment Blues","r":13},
 {"t":"2026-01-01T14:53:46Z","g":1151340,"a":"ACHIEVEMENT_10","n":"Bunker Buster","r":15.6},
@@ -816,5 +816,7 @@
 {"t":"2026-12-12T12:50:28Z","g":4001890,"a":"A11_KillscoreMultiplier","n":"Impressive","r":83},
 {"t":"2026-12-12T12:51:46Z","g":4001890,"a":"A24_MaxBoat","n":"I am speed","r":64.8},
 {"t":"2026-12-12T13:15:15Z","g":4001890,"a":"A17_Roulette","n":"All in","r":39.9},
-{"t":"2026-12-12T13:27:39Z","g":4001890,"a":"A12_360Noscope","n":"360 no scope","r":65.5}
+{"t":"2026-12-12T13:27:39Z","g":4001890,"a":"A12_360Noscope","n":"360 no scope","r":65.5},
+{"t":"2026-12-12T14:04:43Z","g":4001890,"a":"A06_FlyingBoat","n":"I'm the bird now","r":33.9},
+{"t":"2026-12-12T14:10:49Z","g":4001890,"a":"A10_EatMiniBoss","n":"Competitive eating","r":24.8}
 ]}

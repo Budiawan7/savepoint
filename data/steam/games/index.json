@@ -11367,16 +11367,34 @@
             "appId": 4001890,
             "hasAchievements": true,
             "total": 31,
-            "unlocked": 20,
+            "unlocked": 22,
             "gameName": "How to Fish",
             "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/45c4ddff4901e32c4b8b643e1b97d0d01898d299/header.jpg",
             "coverUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/280684ffc5f512083f4e81a551df2b9ae3ff71db/library_capsule_2x.jpg",
-            "playtimeForever": 320,
-            "lastPlayedTs": "2026-12-12T13:58:33.000Z",
+            "playtimeForever": 338,
+            "lastPlayedTs": "2026-12-12T14:16:26.000Z",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4001890/5c598fcb05447d87a6c67b5b9224103d7d93c16d.jpg",
-            "lastUnlockedAt": "2026-12-12T13:27:39.000Z",
-            "lastUnlockName": "360 no scope",
+            "lastUnlockedAt": "2026-12-12T14:10:49.000Z",
+            "lastUnlockName": "Competitive eating",
             "preview": [
+                {
+                    "apiName": "A10_EatMiniBoss",
+                    "displayName": "Competitive eating",
+                    "unlocked": true,
+                    "unlockedAt": "2026-12-12T14:10:49.000Z",
+                    "iconUrl": "09cd177f7515ba9d693b6c2ebf7ed8bc2794b4d9.jpg",
+                    "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
+                    "globalPct": 24.8
+                },
+                {
+                    "apiName": "A06_FlyingBoat",
+                    "displayName": "I'm the bird now",
+                    "unlocked": true,
+                    "unlockedAt": "2026-12-12T14:04:43.000Z",
+                    "iconUrl": "bc58e071e58ac9e5ca2797f2969fadcdec9fb038.jpg",
+                    "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
+                    "globalPct": 33.9
+                },
                 {
                     "apiName": "A12_360Noscope",
                     "displayName": "360 no scope",
@@ -11412,24 +11430,6 @@
                     "iconUrl": "5e68e833d65a5892b8a75e42a4d4e3dfc4fe991a.jpg",
                     "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
                     "globalPct": 83
-                },
-                {
-                    "apiName": "A30_EquipBow",
-                    "displayName": "Hobin Rood",
-                    "unlocked": true,
-                    "unlockedAt": "2026-12-12T12:43:57.000Z",
-                    "iconUrl": "57d3cc31607d6c7532174c784e5be3ee7c51687b.jpg",
-                    "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
-                    "globalPct": 9.3
-                },
-                {
-                    "apiName": "A13_Boss3",
-                    "displayName": "Vacation",
-                    "unlocked": true,
-                    "unlockedAt": "2026-12-12T12:32:38.000Z",
-                    "iconUrl": "97f20b60e492d66ed5658a8b38a27aef46a6bb91.jpg",
-                    "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
-                    "globalPct": 71
                 }
             ]
         }

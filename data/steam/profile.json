@@ -1,23 +1,23 @@
 {
     "metadata": {
-        "extractionTimestamp": "2026-12-12T14:02:21.151Z"
+        "extractionTimestamp": "2026-12-12T19:34:14.645Z"
     },
     "profile": {
         "steamId": "76561198397857065",
         "displayName": "DiggieDaw",
         "avatar": "https://avatars.steamstatic.com/a3229cfe368bf08019ea50ad1f39d65a711f76ac_full.jpg",
         "profileUrl": "https://steamcommunity.com/id/budiawan/",
-        "status": 3,
-        "lastOnline": "2026-12-11T15:29:48.000Z",
+        "status": 0,
+        "lastOnline": "2026-12-12T16:16:29.000Z",
         "countryCode": "ID"
     },
     "stats": {
         "totalGames": 457,
-        "totalPlaytimeMin": 384802,
-        "totalPlaytimeHrs": 6413,
+        "totalPlaytimeMin": 384820,
+        "totalPlaytimeHrs": 6414,
         "gamesWithPlaytime": 188,
         "totalAchievements": 8624,
-        "unlockedAchievements": 3055,
+        "unlockedAchievements": 3057,
         "gamesWithAchievements": 127,
         "perfectCount": 19,
         "completionPct": 35,
@@ -27,12 +27,12 @@
         {
             "appId": 4001890,
             "name": "How to Fish",
-            "playtime2Weeks": 320,
-            "playtimeForever": 320,
+            "playtime2Weeks": 338,
+            "playtimeForever": 338,
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4001890/5c598fcb05447d87a6c67b5b9224103d7d93c16d.jpg",
             "storeUrl": "https://store.steampowered.com/app/4001890",
-            "lastPlayedTs": "2026-12-12T13:58:33.000Z",
-            "achUnlocked": 20,
+            "lastPlayedTs": "2026-12-12T14:16:26.000Z",
+            "achUnlocked": 22,
             "achTotal": 31
         },
         {
@@ -94,21 +94,21 @@
     "mostRecentGame": {
         "appId": 4001890,
         "name": "How to Fish",
-        "playtime2Weeks": 320,
-        "playtimeForever": 320,
+        "playtime2Weeks": 338,
+        "playtimeForever": 338,
         "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4001890/5c598fcb05447d87a6c67b5b9224103d7d93c16d.jpg",
         "storeUrl": "https://store.steampowered.com/app/4001890",
-        "lastPlayedTs": "2026-12-12T13:58:33.000Z"
+        "lastPlayedTs": "2026-12-12T14:16:26.000Z"
     },
     "mostRecentUnlock": {
         "appId": 4001890,
         "gameName": "How to Fish",
-        "apiName": "A12_360Noscope",
-        "displayName": "360 no scope",
-        "description": "Kill a creature with a 360 no scope",
-        "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4001890/a55985a010ece627f4dff09393720b4c4e79d369.jpg",
-        "unlockedAt": "2026-12-12T13:27:39.000Z",
-        "globalPct": 65.5
+        "apiName": "A10_EatMiniBoss",
+        "displayName": "Competitive eating",
+        "description": "Eat a mini-boss",
+        "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4001890/09cd177f7515ba9d693b6c2ebf7ed8bc2794b4d9.jpg",
+        "unlockedAt": "2026-12-12T14:10:49.000Z",
+        "globalPct": 24.8
     },
     "perfectGames": [
         {
