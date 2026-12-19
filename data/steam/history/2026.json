@@ -1,5 +1,5 @@
 {
-"metadata": {"generatedAt":"2026-12-19T04:27:53.912Z","year":2026,"count":853},
+"metadata": {"generatedAt":"2026-12-19T10:43:46.028Z","year":2026,"count":857},
 "unlocks": [
 {"t":"2026-01-01T09:33:28Z","g":1151340,"a":"ACHIEVEMENT_6","n":"Recruitment Blues","r":13},
 {"t":"2026-01-01T14:53:46Z","g":1151340,"a":"ACHIEVEMENT_10","n":"Bunker Buster","r":15.6},
@@ -853,5 +853,9 @@
 {"t":"2026-12-18T13:55:28Z","g":409710,"a":"ACHIEVEMENT_137","n":"Irony","r":8.6},
 {"t":"2026-12-18T15:08:46Z","g":409710,"a":"ACHIEVEMENT_28","n":"Defeated Andrew Ryan","r":26.6},
 {"t":"2026-12-18T15:28:43Z","g":409710,"a":"ACHIEVEMENT_94","n":"Maxed All Tracks","r":15.2},
-{"t":"2026-12-18T15:57:36Z","g":409710,"a":"ACHIEVEMENT_100","n":"Three Fully Upgraded Weapons","r":22}
+{"t":"2026-12-18T15:57:36Z","g":409710,"a":"ACHIEVEMENT_100","n":"Three Fully Upgraded Weapons","r":22},
+{"t":"2026-12-19T09:43:13Z","g":409710,"a":"ACHIEVEMENT_30","n":"Broke Fontaine's Mind Control","r":25.1},
+{"t":"2026-12-19T10:04:36Z","g":409710,"a":"ACHIEVEMENT_101","n":"Four Fully upgraded Weapons","r":16.6},
+{"t":"2026-12-19T10:32:10Z","g":409710,"a":"ACHIEVEMENT_134","n":"Dealt with every Little Sister","r":15.9},
+{"t":"2026-12-19T10:36:24Z","g":409710,"a":"ACHIEVEMENT_131","n":"Tonic Collector","r":14.8}
 ]}

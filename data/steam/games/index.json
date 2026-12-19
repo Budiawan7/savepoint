@@ -4148,14 +4148,50 @@
             "appId": 409710,
             "hasAchievements": true,
             "total": 68,
-            "unlocked": 26,
+            "unlocked": 30,
             "gameName": "BioShock Remastered",
-            "playtimeForever": 486,
-            "lastPlayedTs": "2026-12-18T16:45:20.000Z",
+            "playtimeForever": 546,
+            "lastPlayedTs": "2026-12-19T10:36:00.000Z",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/eb72262cd3ccc3219dd76392be3b60a4b6cbfd38.jpg",
-            "lastUnlockedAt": "2026-12-18T15:57:36.000Z",
-            "lastUnlockName": "Three Fully Upgraded Weapons",
+            "lastUnlockedAt": "2026-12-19T10:36:24.000Z",
+            "lastUnlockName": "Tonic Collector",
             "preview": [
+                {
+                    "apiName": "ACHIEVEMENT_131",
+                    "displayName": "Tonic Collector",
+                    "unlocked": true,
+                    "unlockedAt": "2026-12-19T10:36:24.000Z",
+                    "iconUrl": "371a8efbc6ba5e16d7248c8f883270da42096bbf.jpg",
+                    "iconGrayUrl": "32d03ba995ca851b0bb42b62539bac810133eaf4.jpg",
+                    "globalPct": 14.8
+                },
+                {
+                    "apiName": "ACHIEVEMENT_134",
+                    "displayName": "Dealt with every Little Sister",
+                    "unlocked": true,
+                    "unlockedAt": "2026-12-19T10:32:10.000Z",
+                    "iconUrl": "43a24e9f08ddc2abd3e37837825fe2d7d255ea11.jpg",
+                    "iconGrayUrl": "1483996342b036fbe9250146acb293e56a978b5c.jpg",
+                    "globalPct": 15.9
+                },
+                {
+                    "apiName": "ACHIEVEMENT_101",
+                    "displayName": "Four Fully upgraded Weapons",
+                    "unlocked": true,
+                    "unlockedAt": "2026-12-19T10:04:36.000Z",
+                    "iconUrl": "34d9a1e7ab161a44261d611a59cfc02d96aea04c.jpg",
+                    "iconGrayUrl": "ccbd4f2b6b2f11582867e781f58e3b9c4664e94c.jpg",
+                    "globalPct": 16.6
+                },
+                {
+                    "apiName": "ACHIEVEMENT_30",
+                    "displayName": "Broke Fontaine's Mind Control",
+                    "unlocked": true,
+                    "unlockedAt": "2026-12-19T09:43:13.000Z",
+                    "iconUrl": "30261b53fe843fcf573d81c540cf4a520733da7a.jpg",
+                    "iconGrayUrl": "95e425d24b955abc14de2f6ed566806ef57d446f.jpg",
+                    "globalPct": 25.1
+                },
                 {
                     "apiName": "ACHIEVEMENT_100",
                     "displayName": "Three Fully Upgraded Weapons",
@@ -4173,42 +4209,6 @@
                     "iconUrl": "d9afcf48d93891cac1b44405b0f275f41c839180.jpg",
                     "iconGrayUrl": "9d172ea197ed382f5158f30b1cc735c259485b14.jpg",
                     "globalPct": 15.2
-                },
-                {
-                    "apiName": "ACHIEVEMENT_28",
-                    "displayName": "Defeated Andrew Ryan",
-                    "unlocked": true,
-                    "unlockedAt": "2026-12-18T15:08:46.000Z",
-                    "iconUrl": "027c4e31e28bc53dc498fd2f84dfcf42eaf94e6b.jpg",
-                    "iconGrayUrl": "caad93414f7667a8aa5095ecb450f46ef8fb7d76.jpg",
-                    "globalPct": 26.6
-                },
-                {
-                    "apiName": "ACHIEVEMENT_137",
-                    "displayName": "Irony",
-                    "unlocked": true,
-                    "unlockedAt": "2026-12-18T13:55:28.000Z",
-                    "iconUrl": "7618e755c3ab4cef35429eb0c51e6a1b6222535c.jpg",
-                    "iconGrayUrl": "68fdf47c96c48422432a507e7971ebb5649626c3.jpg",
-                    "globalPct": 8.6
-                },
-                {
-                    "apiName": "ACHIEVEMENT_26",
-                    "displayName": "Completed Cohen's Masterpiece",
-                    "unlocked": true,
-                    "unlockedAt": "2026-12-18T13:51:47.000Z",
-                    "iconUrl": "10aa51c91c431e07234bc63cca46214267887577.jpg",
-                    "iconGrayUrl": "f3657993f9bfb06728d597b2195fd0429d1fd343.jpg",
-                    "globalPct": 28.5
-                },
-                {
-                    "apiName": "ACHIEVEMENT_72",
-                    "displayName": "Maxed One Track",
-                    "unlocked": true,
-                    "unlockedAt": "2026-12-18T13:46:54.000Z",
-                    "iconUrl": "a6e489f3aba829d5b7077508a1df905b7adf6222.jpg",
-                    "iconGrayUrl": "3fe4a3bdcc9421aa0d597466c5bc45b811ebd28a.jpg",
-                    "globalPct": 26.7
                 }
             ]
         },
@@ -11452,7 +11452,7 @@
                     "unlockedAt": "2026-12-16T15:01:08.000Z",
                     "iconUrl": "82b360170155e88b25173c34c4540215c4d75b94.jpg",
                     "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
-                    "globalPct": 20.1
+                    "globalPct": 20.2
                 },
                 {
                     "apiName": "A16_AllCreatures",
@@ -11461,7 +11461,7 @@
                     "unlockedAt": "2026-12-16T13:24:27.000Z",
                     "iconUrl": "4031100910abf99aa0482464a06991bc9273e417.jpg",
                     "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
-                    "globalPct": 16.4
+                    "globalPct": 16.5
                 },
                 {
                     "apiName": "A25_FinishGame",
@@ -11470,7 +11470,7 @@
                     "unlockedAt": "2026-12-16T13:02:19.000Z",
                     "iconUrl": "717fa9271a6f07b6f3827c6c21fe36e49ab6f0ae.jpg",
                     "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
-                    "globalPct": 45.3
+                    "globalPct": 45.4
                 },
                 {
                     "apiName": "A21_Boss5",
@@ -11479,7 +11479,7 @@
                     "unlockedAt": "2026-12-16T12:59:54.000Z",
                     "iconUrl": "8b8ec5975c1db36b9ee8faffb8497e07e59fa22b.jpg",
                     "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
-                    "globalPct": 47
+                    "globalPct": 47.1
                 },
                 {
                     "apiName": "A22_SeagullDynamite",
@@ -11497,7 +11497,7 @@
                     "unlockedAt": "2026-12-13T06:34:23.000Z",
                     "iconUrl": "e870f7f510d6256f48c73e6be911d2c50fe2de38.jpg",
                     "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
-                    "globalPct": 58.3
+                    "globalPct": 58.5
                 }
             ]
         }
