@@ -14,7 +14,7 @@
             "iconUrl": "dac82a85ceb1493bb2155d41890b4a6099f5eaa5.jpg",
             "iconGrayUrl": "6177e17de19eea95ad1af0503f32d6ef74ceacee.jpg",
             "hidden": false,
-            "globalPct": 62.7
+            "globalPct": 62.5
         },
         {
             "apiName": "1",
@@ -25,7 +25,7 @@
             "iconUrl": "2a5c84271214a05435ea1c7a60bacc1cbbc5fa5a.jpg",
             "iconGrayUrl": "07bdd379cb15b8732e156a38b1207bc72c6e9212.jpg",
             "hidden": false,
-            "globalPct": 55.4
+            "globalPct": 55.3
         },
         {
             "apiName": "2",
@@ -36,7 +36,7 @@
             "iconUrl": "b81de530e1de874a4add0b690d372df3ffc44ea2.jpg",
             "iconGrayUrl": "54b8d609ae49a3bfc55ba518622f7eeb155863df.jpg",
             "hidden": false,
-            "globalPct": 44.5
+            "globalPct": 44.3
         },
         {
             "apiName": "3",
@@ -58,7 +58,7 @@
             "iconUrl": "0db49d4d468db3597bdbbd5c42296de05b02dc5d.jpg",
             "iconGrayUrl": "ec152654126dba4a9d308c6e6716049af7885d49.jpg",
             "hidden": true,
-            "globalPct": 11.8
+            "globalPct": 11.7
         },
         {
             "apiName": "5",
@@ -80,7 +80,7 @@
             "iconUrl": "73b81a2c4c59bfdf3d87bab03cb2932b4953fe18.jpg",
             "iconGrayUrl": "e6a1ebbf79099f54f0abd7f36f45c639e7a70238.jpg",
             "hidden": false,
-            "globalPct": 40.4
+            "globalPct": 40.3
         },
         {
             "apiName": "7",
@@ -91,7 +91,7 @@
             "iconUrl": "da975460e6ca17e1cf397d598d4eb9c65502f786.jpg",
             "iconGrayUrl": "ecc68d32d9c812da5bc43676d4c3315113682f95.jpg",
             "hidden": false,
-            "globalPct": 32.1
+            "globalPct": 32
         },
         {
             "apiName": "9",
@@ -102,7 +102,7 @@
             "iconUrl": "c0330b9f16d6491c4ac9569270d9edce2ce3cd7a.jpg",
             "iconGrayUrl": "818e6e4bda95a1882ec7f3f6bb9564f0da375468.jpg",
             "hidden": false,
-            "globalPct": 13.7
+            "globalPct": 13.6
         },
         {
             "apiName": "11",
@@ -113,7 +113,7 @@
             "iconUrl": "dafe0ceff688bebb1c8554cbfa478e9826eb7074.jpg",
             "iconGrayUrl": "c0e16fe2b61793bfd49d7e2af4b7d1b0593b1b31.jpg",
             "hidden": false,
-            "globalPct": 28.9
+            "globalPct": 28.8
         },
         {
             "apiName": "12",
@@ -157,7 +157,7 @@
             "iconUrl": "2666e6c58519e6ed2ca512c09f12bbb315c7fb47.jpg",
             "iconGrayUrl": "beffe8417c2eda8ed5a4cfe64243a00bef082cac.jpg",
             "hidden": false,
-            "globalPct": 7.3
+            "globalPct": 7.2
         },
         {
             "apiName": "17",
@@ -179,7 +179,7 @@
             "iconUrl": "67f2c064873468b80c57218f0992c15f7d2fe83e.jpg",
             "iconGrayUrl": "7c1023f2d0451e46774d3fe48061add05595739c.jpg",
             "hidden": false,
-            "globalPct": 42.7
+            "globalPct": 42.6
         },
         {
             "apiName": "19",
@@ -190,7 +190,7 @@
             "iconUrl": "62714a3e361e1def16aac1dcd1e482dcf2fc3ce0.jpg",
             "iconGrayUrl": "68b279f8824f4dd6ef2b757e166fd182fecd8766.jpg",
             "hidden": false,
-            "globalPct": 27
+            "globalPct": 26.9
         },
         {
             "apiName": "20",
@@ -201,7 +201,7 @@
             "iconUrl": "354c8650487d1359012892dd35ac23c7d83f4266.jpg",
             "iconGrayUrl": "a5d807e92ba144baf132f396e7b147971c3a450f.jpg",
             "hidden": false,
-            "globalPct": 37.7
+            "globalPct": 37.6
         },
         {
             "apiName": "21",
@@ -212,7 +212,7 @@
             "iconUrl": "b20a49e94c49ef54d009da987d56b0f9b74447ae.jpg",
             "iconGrayUrl": "7f64b911651503b56dab7043f6c080d1a2039a4a.jpg",
             "hidden": false,
-            "globalPct": 22.9
+            "globalPct": 22.8
         },
         {
             "apiName": "22",
@@ -223,7 +223,7 @@
             "iconUrl": "dbdadb45ca89cb24ce68025395b9642a84d9efbd.jpg",
             "iconGrayUrl": "cfc894dec25b40607593ce445d352f2017907343.jpg",
             "hidden": false,
-            "globalPct": 2.6
+            "globalPct": 2.5
         },
         {
             "apiName": "24",
@@ -234,7 +234,7 @@
             "iconUrl": "e3c6269d906e909415d31d5b7962166c0951509d.jpg",
             "iconGrayUrl": "0c09af367d44d9ab2959568dd64be4e4778aa358.jpg",
             "hidden": false,
-            "globalPct": 57.7
+            "globalPct": 57.5
         },
         {
             "apiName": "25",
@@ -245,7 +245,7 @@
             "iconUrl": "2400541f7661159b571cf767db7af4bd1125341a.jpg",
             "iconGrayUrl": "f7dadfcf2c688a119d43243db3e2dfa21dd28b76.jpg",
             "hidden": false,
-            "globalPct": 42.9
+            "globalPct": 42.8
         },
         {
             "apiName": "26",
@@ -267,7 +267,7 @@
             "iconUrl": "cdc37596680321cfc1f5aef5f6c02e8384d07d62.jpg",
             "iconGrayUrl": "776e36d4bf17ce2e2c2ccda48ced77f47a1b5e20.jpg",
             "hidden": false,
-            "globalPct": 49.5
+            "globalPct": 49.4
         },
         {
             "apiName": "28",
@@ -278,7 +278,7 @@
             "iconUrl": "2c8433424f9e87d55b64b1ddbdcef1ea75d36d4c.jpg",
             "iconGrayUrl": "199dcfdec8d8225fec5b81a1427449ed340ee7e0.jpg",
             "hidden": false,
-            "globalPct": 44.4
+            "globalPct": 44.2
         },
         {
             "apiName": "29",
@@ -289,7 +289,7 @@
             "iconUrl": "ac76efc80def3d8a94b0deb8afa50acd635acb0d.jpg",
             "iconGrayUrl": "22972e08a13cc9b0314b10fd1342dbd8dd35560f.jpg",
             "hidden": false,
-            "globalPct": 31.2
+            "globalPct": 31.1
         },
         {
             "apiName": "30",
@@ -311,7 +311,7 @@
             "iconUrl": "b64a25c56092e41337b442b3dc70a38d5c81108a.jpg",
             "iconGrayUrl": "b651efe332d9deaa81d19473a10770c15d08f1f8.jpg",
             "hidden": false,
-            "globalPct": 3.4
+            "globalPct": 3.3
         },
         {
             "apiName": "32",
@@ -322,7 +322,7 @@
             "iconUrl": "204eb62019fa81c54d4dafa83c05c8e16fe7fde1.jpg",
             "iconGrayUrl": "b56991cd861dca1a1258e95fe2f6d64d09f07406.jpg",
             "hidden": false,
-            "globalPct": 33.4
+            "globalPct": 33.3
         },
         {
             "apiName": "34",
@@ -355,7 +355,7 @@
             "iconUrl": "d013c91bc0788fd047be29bf04447c4ada43b57c.jpg",
             "iconGrayUrl": "2d12730539cce0e1635d6242090d22e38284c27d.jpg",
             "hidden": false,
-            "globalPct": 43.2
+            "globalPct": 43
         },
         {
             "apiName": "Achievement_LocalLegend",
@@ -377,7 +377,7 @@
             "iconUrl": "2e7140faedb46bc0b0794b5b38bade8ff4debd8f.jpg",
             "iconGrayUrl": "b41bc0882f0236ecdd87662886e49f9494050b62.jpg",
             "hidden": false,
-            "globalPct": 7
+            "globalPct": 6.9
         },
         {
             "apiName": "Achievement_Stardrop",
@@ -421,7 +421,7 @@
             "iconUrl": "1ec2b88c7f5e482edfc962a649360b40c38a4401.jpg",
             "iconGrayUrl": "0633bdab9800ec8f3458167f9da582bc708ff4f0.jpg",
             "hidden": false,
-            "globalPct": 40.9
+            "globalPct": 40.8
         },
         {
             "apiName": "Achievement_MasterOfTheFiveWays",
@@ -465,7 +465,7 @@
             "iconUrl": "c4e52cbeaed5567f23837b9555a26c68f6054a39.jpg",
             "iconGrayUrl": "3b9aae19f5db70dfa7cbb62abde536aef99bc292.jpg",
             "hidden": false,
-            "globalPct": 9.9
+            "globalPct": 9.8
         },
         {
             "apiName": "37",
@@ -498,7 +498,7 @@
             "iconUrl": "eb08a0d235fbc862f7d01fbe8b20bc88c42e4225.jpg",
             "iconGrayUrl": "14ec8f609d2bbd9c93270969930e78acb244c0e3.jpg",
             "hidden": false,
-            "globalPct": 4.4
+            "globalPct": 4.3
         },
         {
             "apiName": "41",
@@ -542,11 +542,11 @@
             "iconUrl": "c27841b3907d4cb18d12509f473964760a30b702.jpg",
             "iconGrayUrl": "000073da0abf4060659523641c1a6422fffec4ab.jpg",
             "hidden": false,
-            "globalPct": 17.7
+            "globalPct": 17.6
         }
     ],
-    "playtimeForever": 9463,
-    "lastPlayedTs": "2026-12-13T10:03:03.000Z",
+    "playtimeForever": 9633,
+    "lastPlayedTs": "2026-12-19T15:30:46.000Z",
     "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/413150/35d1377200084a4034238c05b0c8930451e2fb40.jpg",
     "lastUnlockedAt": "2026-12-13T08:02:18.000Z",
     "lastUnlockName": "Artisan",
@@ -558,7 +558,7 @@
             "unlockedAt": "2026-12-13T08:02:18.000Z",
             "iconUrl": "b20a49e94c49ef54d009da987d56b0f9b74447ae.jpg",
             "iconGrayUrl": "7f64b911651503b56dab7043f6c080d1a2039a4a.jpg",
-            "globalPct": 22.9
+            "globalPct": 22.8
         },
         {
             "apiName": "12",
@@ -585,7 +585,7 @@
             "unlockedAt": "2021-08-17T03:44:36.000Z",
             "iconUrl": "dafe0ceff688bebb1c8554cbfa478e9826eb7074.jpg",
             "iconGrayUrl": "c0e16fe2b61793bfd49d7e2af4b7d1b0593b1b31.jpg",
-            "globalPct": 28.9
+            "globalPct": 28.8
         },
         {
             "apiName": "19",
@@ -594,7 +594,7 @@
             "unlockedAt": "2021-07-21T16:23:27.000Z",
             "iconUrl": "62714a3e361e1def16aac1dcd1e482dcf2fc3ce0.jpg",
             "iconGrayUrl": "68b279f8824f4dd6ef2b757e166fd182fecd8766.jpg",
-            "globalPct": 27
+            "globalPct": 26.9
         },
         {
             "apiName": "3",

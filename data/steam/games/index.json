@@ -4148,14 +4148,41 @@
             "appId": 409710,
             "hasAchievements": true,
             "total": 68,
-            "unlocked": 30,
+            "unlocked": 33,
             "gameName": "BioShock Remastered",
-            "playtimeForever": 546,
-            "lastPlayedTs": "2026-12-19T10:36:00.000Z",
+            "playtimeForever": 644,
+            "lastPlayedTs": "2026-12-19T12:13:38.000Z",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/eb72262cd3ccc3219dd76392be3b60a4b6cbfd38.jpg",
-            "lastUnlockedAt": "2026-12-19T10:36:24.000Z",
-            "lastUnlockName": "Tonic Collector",
+            "lastUnlockedAt": "2026-12-19T11:52:38.000Z",
+            "lastUnlockName": "Little Sister Savior",
             "preview": [
+                {
+                    "apiName": "ACHIEVEMENT_130",
+                    "displayName": "Little Sister Savior",
+                    "unlocked": true,
+                    "unlockedAt": "2026-12-19T11:52:38.000Z",
+                    "iconUrl": "acd101c88619fe8e01cbd35bb46ad1d171205d71.jpg",
+                    "iconGrayUrl": "198b63366d143e3a3d17abde4d7274a5a2d7bed8.jpg",
+                    "globalPct": 20.2
+                },
+                {
+                    "apiName": "ACHIEVEMENT_55",
+                    "displayName": "Defeated Atlas",
+                    "unlocked": true,
+                    "unlockedAt": "2026-12-19T11:52:04.000Z",
+                    "iconUrl": "46e9221f87eb4131044b6ca8263bbe58a395c609.jpg",
+                    "iconGrayUrl": "44cd0dfff94b3dd4b9616e15bce05b3adcca89c6.jpg",
+                    "globalPct": 23.8
+                },
+                {
+                    "apiName": "ACHIEVEMENT_135",
+                    "displayName": "Became a Big Daddy",
+                    "unlocked": true,
+                    "unlockedAt": "2026-12-19T11:12:35.000Z",
+                    "iconUrl": "64a05ba3ebf283e4475bf24e2333dae26e03efa2.jpg",
+                    "iconGrayUrl": "ed649857137a360e3020219baf2c42d0158b1a4c.jpg",
+                    "globalPct": 24.4
+                },
                 {
                     "apiName": "ACHIEVEMENT_131",
                     "displayName": "Tonic Collector",
@@ -4163,7 +4190,7 @@
                     "unlockedAt": "2026-12-19T10:36:24.000Z",
                     "iconUrl": "371a8efbc6ba5e16d7248c8f883270da42096bbf.jpg",
                     "iconGrayUrl": "32d03ba995ca851b0bb42b62539bac810133eaf4.jpg",
-                    "globalPct": 14.8
+                    "globalPct": 14.9
                 },
                 {
                     "apiName": "ACHIEVEMENT_134",
@@ -4172,7 +4199,7 @@
                     "unlockedAt": "2026-12-19T10:32:10.000Z",
                     "iconUrl": "43a24e9f08ddc2abd3e37837825fe2d7d255ea11.jpg",
                     "iconGrayUrl": "1483996342b036fbe9250146acb293e56a978b5c.jpg",
-                    "globalPct": 15.9
+                    "globalPct": 16.1
                 },
                 {
                     "apiName": "ACHIEVEMENT_101",
@@ -4181,34 +4208,7 @@
                     "unlockedAt": "2026-12-19T10:04:36.000Z",
                     "iconUrl": "34d9a1e7ab161a44261d611a59cfc02d96aea04c.jpg",
                     "iconGrayUrl": "ccbd4f2b6b2f11582867e781f58e3b9c4664e94c.jpg",
-                    "globalPct": 16.6
-                },
-                {
-                    "apiName": "ACHIEVEMENT_30",
-                    "displayName": "Broke Fontaine's Mind Control",
-                    "unlocked": true,
-                    "unlockedAt": "2026-12-19T09:43:13.000Z",
-                    "iconUrl": "30261b53fe843fcf573d81c540cf4a520733da7a.jpg",
-                    "iconGrayUrl": "95e425d24b955abc14de2f6ed566806ef57d446f.jpg",
-                    "globalPct": 25.1
-                },
-                {
-                    "apiName": "ACHIEVEMENT_100",
-                    "displayName": "Three Fully Upgraded Weapons",
-                    "unlocked": true,
-                    "unlockedAt": "2026-12-18T15:57:36.000Z",
-                    "iconUrl": "483a6f35e722d4e89d101a9bd6fa8cbbba2a32fa.jpg",
-                    "iconGrayUrl": "1ad0b37e9bea2bf9263e2ea43473126bfbb649f8.jpg",
-                    "globalPct": 22
-                },
-                {
-                    "apiName": "ACHIEVEMENT_94",
-                    "displayName": "Maxed All Tracks",
-                    "unlocked": true,
-                    "unlockedAt": "2026-12-18T15:28:43.000Z",
-                    "iconUrl": "d9afcf48d93891cac1b44405b0f275f41c839180.jpg",
-                    "iconGrayUrl": "9d172ea197ed382f5158f30b1cc735c259485b14.jpg",
-                    "globalPct": 15.2
+                    "globalPct": 16.8
                 }
             ]
         },
@@ -4218,8 +4218,8 @@
             "total": 49,
             "unlocked": 21,
             "gameName": "Stardew Valley",
-            "playtimeForever": 9463,
-            "lastPlayedTs": "2026-12-13T10:03:03.000Z",
+            "playtimeForever": 9633,
+            "lastPlayedTs": "2026-12-19T15:30:46.000Z",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/413150/35d1377200084a4034238c05b0c8930451e2fb40.jpg",
             "lastUnlockedAt": "2026-12-13T08:02:18.000Z",
             "lastUnlockName": "Artisan",
@@ -4231,7 +4231,7 @@
                     "unlockedAt": "2026-12-13T08:02:18.000Z",
                     "iconUrl": "b20a49e94c49ef54d009da987d56b0f9b74447ae.jpg",
                     "iconGrayUrl": "7f64b911651503b56dab7043f6c080d1a2039a4a.jpg",
-                    "globalPct": 22.9
+                    "globalPct": 22.8
                 },
                 {
                     "apiName": "12",
@@ -4258,7 +4258,7 @@
                     "unlockedAt": "2021-08-17T03:44:36.000Z",
                     "iconUrl": "dafe0ceff688bebb1c8554cbfa478e9826eb7074.jpg",
                     "iconGrayUrl": "c0e16fe2b61793bfd49d7e2af4b7d1b0593b1b31.jpg",
-                    "globalPct": 28.9
+                    "globalPct": 28.8
                 },
                 {
                     "apiName": "19",
@@ -4267,7 +4267,7 @@
                     "unlockedAt": "2021-07-21T16:23:27.000Z",
                     "iconUrl": "62714a3e361e1def16aac1dcd1e482dcf2fc3ce0.jpg",
                     "iconGrayUrl": "68b279f8824f4dd6ef2b757e166fd182fecd8766.jpg",
-                    "globalPct": 27
+                    "globalPct": 26.9
                 },
                 {
                     "apiName": "3",
@@ -11452,7 +11452,7 @@
                     "unlockedAt": "2026-12-16T15:01:08.000Z",
                     "iconUrl": "82b360170155e88b25173c34c4540215c4d75b94.jpg",
                     "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
-                    "globalPct": 20.2
+                    "globalPct": 20.1
                 },
                 {
                     "apiName": "A16_AllCreatures",
@@ -11497,7 +11497,7 @@
                     "unlockedAt": "2026-12-13T06:34:23.000Z",
                     "iconUrl": "e870f7f510d6256f48c73e6be911d2c50fe2de38.jpg",
                     "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
-                    "globalPct": 58.5
+                    "globalPct": 58.4
                 }
             ]
         }

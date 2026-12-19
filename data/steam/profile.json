@@ -1,38 +1,49 @@
 {
     "metadata": {
-        "extractionTimestamp": "2026-12-19T10:43:32.106Z"
+        "extractionTimestamp": "2026-12-19T15:53:16.339Z"
     },
     "profile": {
         "steamId": "76561198397857065",
         "displayName": "DiggieDaw",
         "avatar": "https://avatars.steamstatic.com/a3229cfe368bf08019ea50ad1f39d65a711f76ac_full.jpg",
         "profileUrl": "https://steamcommunity.com/id/budiawan/",
-        "status": 1,
+        "status": 3,
         "lastOnline": "2026-12-18T16:51:55.000Z",
         "countryCode": "ID"
     },
     "stats": {
         "totalGames": 463,
-        "totalPlaytimeMin": 386340,
-        "totalPlaytimeHrs": 6439,
+        "totalPlaytimeMin": 386608,
+        "totalPlaytimeHrs": 6443,
         "gamesWithPlaytime": 189,
         "totalAchievements": 8950,
-        "unlockedAchievements": 3096,
+        "unlockedAchievements": 3099,
         "gamesWithAchievements": 128,
         "perfectCount": 19,
         "completionPct": 34,
-        "avgPlaytimeMin": 2044
+        "avgPlaytimeMin": 2045
     },
     "recentlyPlayed": [
         {
+            "appId": 413150,
+            "name": "Stardew Valley",
+            "playtime2Weeks": 662,
+            "playtimeForever": 9633,
+            "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/413150/35d1377200084a4034238c05b0c8930451e2fb40.jpg",
+            "storeUrl": "https://store.steampowered.com/app/413150",
+            "lastPlayedTs": "2026-12-19T15:30:46.000Z",
+            "achUnlocked": 21,
+            "achTotal": 49
+        },
+        {
             "appId": 409710,
             "name": "BioShock Remastered",
-            "playtime2Weeks": 546,
-            "playtimeForever": 546,
+            "playtime2Weeks": 644,
+            "playtimeForever": 644,
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/eb72262cd3ccc3219dd76392be3b60a4b6cbfd38.jpg",
             "storeUrl": "https://store.steampowered.com/app/409710",
-            "lastPlayedTs": "2026-12-19T10:36:00.000Z",
-            "achUnlocked": 30,
+            "lastPlayedTs": "2026-12-19T12:13:38.000Z",
+            "achUnlocked": 33,
             "achTotal": 68
         },
         {
@@ -60,24 +71,13 @@
         {
             "appId": 2807960,
             "name": "Battlefield™ 6",
-            "playtime2Weeks": 359,
+            "playtime2Weeks": 156,
             "playtimeForever": 7921,
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2807960/3059e94fb89816fe1929a238ac2b55e8be348408.jpg",
             "storeUrl": "https://store.steampowered.com/app/2807960",
             "lastPlayedTs": "2026-12-13T16:32:41.000Z",
             "achUnlocked": 38,
             "achTotal": 53
-        },
-        {
-            "appId": 413150,
-            "name": "Stardew Valley",
-            "playtime2Weeks": 491,
-            "playtimeForever": 9463,
-            "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/413150/35d1377200084a4034238c05b0c8930451e2fb40.jpg",
-            "storeUrl": "https://store.steampowered.com/app/413150",
-            "lastPlayedTs": "2026-12-13T10:03:03.000Z",
-            "achUnlocked": 21,
-            "achTotal": 49
         },
         {
             "appId": 3065170,
@@ -92,23 +92,23 @@
         }
     ],
     "mostRecentGame": {
-        "appId": 409710,
-        "name": "BioShock Remastered",
-        "playtime2Weeks": 546,
-        "playtimeForever": 546,
-        "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/eb72262cd3ccc3219dd76392be3b60a4b6cbfd38.jpg",
-        "storeUrl": "https://store.steampowered.com/app/409710",
-        "lastPlayedTs": "2026-12-19T10:36:00.000Z"
+        "appId": 413150,
+        "name": "Stardew Valley",
+        "playtime2Weeks": 662,
+        "playtimeForever": 9633,
+        "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/413150/35d1377200084a4034238c05b0c8930451e2fb40.jpg",
+        "storeUrl": "https://store.steampowered.com/app/413150",
+        "lastPlayedTs": "2026-12-19T15:30:46.000Z"
     },
     "mostRecentUnlock": {
         "appId": 409710,
         "gameName": "BioShock Remastered",
-        "apiName": "ACHIEVEMENT_131",
-        "displayName": "Tonic Collector",
-        "description": "Collect or Invent 53 Tonics in the Physical, Engineering and Combat tracks.",
-        "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/371a8efbc6ba5e16d7248c8f883270da42096bbf.jpg",
-        "unlockedAt": "2026-12-19T10:36:24.000Z",
-        "globalPct": 14.8
+        "apiName": "ACHIEVEMENT_130",
+        "displayName": "Little Sister Savior",
+        "description": "Complete the game without harvesting any Little Sisters.",
+        "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/acd101c88619fe8e01cbd35bb46ad1d171205d71.jpg",
+        "unlockedAt": "2026-12-19T11:52:38.000Z",
+        "globalPct": 20.2
     },
     "perfectGames": [
         {

@@ -3,12 +3,42 @@
         {
             "appId": 409710,
             "gameName": "BioShock Remastered",
+            "apiName": "ACHIEVEMENT_130",
+            "displayName": "Little Sister Savior",
+            "description": "Complete the game without harvesting any Little Sisters.",
+            "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/acd101c88619fe8e01cbd35bb46ad1d171205d71.jpg",
+            "unlockedAt": "2026-12-19T11:52:38.000Z",
+            "globalPct": 20.2
+        },
+        {
+            "appId": 409710,
+            "gameName": "BioShock Remastered",
+            "apiName": "ACHIEVEMENT_55",
+            "displayName": "Defeated Atlas",
+            "description": "",
+            "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/46e9221f87eb4131044b6ca8263bbe58a395c609.jpg",
+            "unlockedAt": "2026-12-19T11:52:04.000Z",
+            "globalPct": 23.8
+        },
+        {
+            "appId": 409710,
+            "gameName": "BioShock Remastered",
+            "apiName": "ACHIEVEMENT_135",
+            "displayName": "Became a Big Daddy",
+            "description": "",
+            "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/64a05ba3ebf283e4475bf24e2333dae26e03efa2.jpg",
+            "unlockedAt": "2026-12-19T11:12:35.000Z",
+            "globalPct": 24.4
+        },
+        {
+            "appId": 409710,
+            "gameName": "BioShock Remastered",
             "apiName": "ACHIEVEMENT_131",
             "displayName": "Tonic Collector",
             "description": "Collect or Invent 53 Tonics in the Physical, Engineering and Combat tracks.",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/371a8efbc6ba5e16d7248c8f883270da42096bbf.jpg",
             "unlockedAt": "2026-12-19T10:36:24.000Z",
-            "globalPct": 14.8
+            "globalPct": 14.9
         },
         {
             "appId": 409710,
@@ -18,7 +48,7 @@
             "description": "Either Harvest or Rescue every Little Sister in the game.",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/43a24e9f08ddc2abd3e37837825fe2d7d255ea11.jpg",
             "unlockedAt": "2026-12-19T10:32:10.000Z",
-            "globalPct": 15.9
+            "globalPct": 16.1
         },
         {
             "appId": 409710,
@@ -28,7 +58,7 @@
             "description": "Fully upgrade four weapons.",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/34d9a1e7ab161a44261d611a59cfc02d96aea04c.jpg",
             "unlockedAt": "2026-12-19T10:04:36.000Z",
-            "globalPct": 16.6
+            "globalPct": 16.8
         },
         {
             "appId": 409710,
@@ -38,7 +68,7 @@
             "description": "",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/30261b53fe843fcf573d81c540cf4a520733da7a.jpg",
             "unlockedAt": "2026-12-19T09:43:13.000Z",
-            "globalPct": 25.1
+            "globalPct": 25.3
         },
         {
             "appId": 409710,
@@ -48,7 +78,7 @@
             "description": "Fully upgrade three weapons.",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/483a6f35e722d4e89d101a9bd6fa8cbbba2a32fa.jpg",
             "unlockedAt": "2026-12-18T15:57:36.000Z",
-            "globalPct": 22
+            "globalPct": 22.2
         },
         {
             "appId": 409710,
@@ -58,7 +88,7 @@
             "description": "Purchased every slot in all four Plasmid and Tonic tracks.",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/d9afcf48d93891cac1b44405b0f275f41c839180.jpg",
             "unlockedAt": "2026-12-18T15:28:43.000Z",
-            "globalPct": 15.2
+            "globalPct": 15.4
         },
         {
             "appId": 409710,
@@ -68,7 +98,7 @@
             "description": "",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/027c4e31e28bc53dc498fd2f84dfcf42eaf94e6b.jpg",
             "unlockedAt": "2026-12-18T15:08:46.000Z",
-            "globalPct": 26.6
+            "globalPct": 26.8
         },
         {
             "appId": 409710,
@@ -78,7 +108,7 @@
             "description": "",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/7618e755c3ab4cef35429eb0c51e6a1b6222535c.jpg",
             "unlockedAt": "2026-12-18T13:55:28.000Z",
-            "globalPct": 8.6
+            "globalPct": 8.7
         },
         {
             "appId": 409710,
@@ -88,7 +118,7 @@
             "description": "",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/10aa51c91c431e07234bc63cca46214267887577.jpg",
             "unlockedAt": "2026-12-18T13:51:47.000Z",
-            "globalPct": 28.5
+            "globalPct": 28.7
         },
         {
             "appId": 409710,
@@ -98,7 +128,7 @@
             "description": "Purchased every slot in one of the Plasmid or Tonic tracks.",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/a6e489f3aba829d5b7077508a1df905b7adf6222.jpg",
             "unlockedAt": "2026-12-18T13:46:54.000Z",
-            "globalPct": 26.7
+            "globalPct": 26.9
         },
         {
             "appId": 409710,
@@ -108,7 +138,7 @@
             "description": "Successfully complete 50 hacks.",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/259d714bec6694d8e45c6ed702926b07ec2092b6.jpg",
             "unlockedAt": "2026-12-18T13:19:42.000Z",
-            "globalPct": 29.6
+            "globalPct": 29.8
         },
         {
             "appId": 409710,
@@ -118,7 +148,7 @@
             "description": "Fully upgrade two weapons.",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/973c19f23157555b6c75f5a15d6ec236ea4e509c.jpg",
             "unlockedAt": "2026-12-18T12:57:07.000Z",
-            "globalPct": 26
+            "globalPct": 26.2
         },
         {
             "appId": 409710,
@@ -128,7 +158,7 @@
             "description": "Successfully invented all possible ammo types.",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/75724011fb40d8e15e32346e4bf7d95c7489764f.jpg",
             "unlockedAt": "2026-12-18T12:46:45.000Z",
-            "globalPct": 12.8
+            "globalPct": 12.9
         },
         {
             "appId": 409710,
@@ -138,7 +168,7 @@
             "description": "",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/8d3b41305e82132eb71a1eb8d4329853ce98af36.jpg",
             "unlockedAt": "2026-12-18T12:43:08.000Z",
-            "globalPct": 32
+            "globalPct": 32.2
         },
         {
             "appId": 409710,
@@ -148,7 +178,7 @@
             "description": "Fully upgrade one weapon.",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/a4448d76f93b84d43a3e8895249b247c541c4e95.jpg",
             "unlockedAt": "2026-12-18T12:12:44.000Z",
-            "globalPct": 30.5
+            "globalPct": 30.7
         },
         {
             "appId": 409710,
@@ -158,7 +188,7 @@
             "description": "Successfully invent at least one item.",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/9eb8f5086a9395d86fe8096e53a88fa5086487f4.jpg",
             "unlockedAt": "2026-12-18T11:52:40.000Z",
-            "globalPct": 36.4
+            "globalPct": 36.5
         },
         {
             "appId": 409710,
@@ -168,7 +198,7 @@
             "description": "Acquire at least one weapon upgrade.",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/11b9658bdaedcc06cb3f819e31769f08c44800f2.jpg",
             "unlockedAt": "2026-12-17T15:49:30.000Z",
-            "globalPct": 39.8
+            "globalPct": 39.9
         },
         {
             "appId": 409710,
@@ -178,7 +208,7 @@
             "description": "",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/087ad085a9caee4820205b2a1ce5d8a6acf4d87a.jpg",
             "unlockedAt": "2026-12-17T15:43:42.000Z",
-            "globalPct": 40.1
+            "globalPct": 40.2
         },
         {
             "appId": 409710,
@@ -208,7 +238,7 @@
             "description": "Take a Research Photo of the highest grade.",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/f1dfd0403c569e20681d82e1f9a989d3dd35300e.jpg",
             "unlockedAt": "2026-12-17T15:16:36.000Z",
-            "globalPct": 41.3
+            "globalPct": 41.4
         },
         {
             "appId": 409710,
@@ -218,7 +248,7 @@
             "description": "Take at least one Research Photo of a Splicer.",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/113392897e54b27914ac0bc86cf00300b13261a9.jpg",
             "unlockedAt": "2026-12-17T15:16:36.000Z",
-            "globalPct": 45.1
+            "globalPct": 45.2
         },
         {
             "appId": 409710,
@@ -238,7 +268,7 @@
             "description": "",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/14266c1e3b03381b2f5a7861ce3c2770bc35615c.jpg",
             "unlockedAt": "2026-12-17T14:34:18.000Z",
-            "globalPct": 57.4
+            "globalPct": 57.3
         },
         {
             "appId": 409710,
@@ -278,7 +308,7 @@
             "description": "Successfully hack a security bot.",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/79d4d974569025a64a57ac5ad8f60f2ab028a63a.jpg",
             "unlockedAt": "2026-12-17T13:56:58.000Z",
-            "globalPct": 73.9
+            "globalPct": 73.8
         },
         {
             "appId": 409710,
@@ -288,7 +318,7 @@
             "description": "Successfully complete the Welcome To Rapture Level.",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/5f0fa6f71c73e5c8d73067be81eddce2d7deda32.jpg",
             "unlockedAt": "2026-12-17T13:55:33.000Z",
-            "globalPct": 74.9
+            "globalPct": 74.8
         },
         {
             "appId": 409710,
@@ -308,7 +338,7 @@
             "description": "Sell something worth 100,000 or more",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4001890/82b360170155e88b25173c34c4540215c4d75b94.jpg",
             "unlockedAt": "2026-12-16T15:01:08.000Z",
-            "globalPct": 20.2
+            "globalPct": 20.1
         },
         {
             "appId": 4001890,
@@ -368,7 +398,7 @@
             "description": "Craft 30 different items.",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/413150/b20a49e94c49ef54d009da987d56b0f9b74447ae.jpg",
             "unlockedAt": "2026-12-13T08:02:18.000Z",
-            "globalPct": 22.9
+            "globalPct": 22.8
         },
         {
             "appId": 413150,
@@ -388,7 +418,7 @@
             "description": "Defend the scared islanders from the terrorizing bird",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4001890/e870f7f510d6256f48c73e6be911d2c50fe2de38.jpg",
             "unlockedAt": "2026-12-13T06:34:23.000Z",
-            "globalPct": 58.5
+            "globalPct": 58.4
         },
         {
             "appId": 4001890,
@@ -438,7 +468,7 @@
             "description": "Buy the best engine for the boat",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4001890/669f3fd0b5a8952445dc00cfe0d423ab8cd9ab60.jpg",
             "unlockedAt": "2026-12-12T12:51:46.000Z",
-            "globalPct": 64.6
+            "globalPct": 64.5
         },
         {
             "appId": 4001890,
@@ -468,7 +498,7 @@
             "description": "Help the tourist swim on his vacation",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4001890/97f20b60e492d66ed5658a8b38a27aef46a6bb91.jpg",
             "unlockedAt": "2026-12-12T12:32:38.000Z",
-            "globalPct": 70.8
+            "globalPct": 70.7
         },
         {
             "appId": 4001890,
@@ -488,7 +518,7 @@
             "description": "Find money in a bottle",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4001890/05b417a939ac2c4e6ddcece2a3e694b59b4e7a45.jpg",
             "unlockedAt": "2026-12-12T12:15:06.000Z",
-            "globalPct": 20
+            "globalPct": 20.1
         },
         {
             "appId": 4001890,
@@ -578,7 +608,7 @@
             "description": "Unlock a legendary skin from the slot machine",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4001890/fb6197d91ad32488087439f861627f4757b03077.jpg",
             "unlockedAt": "2026-12-11T13:24:38.000Z",
-            "globalPct": 67.4
+            "globalPct": 67.3
         },
         {
             "appId": 4001890,
@@ -588,7 +618,7 @@
             "description": "Earn your first euro",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4001890/ec4cf0382f82ce1b2a603c436c6e388316bd02ce.jpg",
             "unlockedAt": "2026-12-11T12:59:56.000Z",
-            "globalPct": 24
+            "globalPct": 24.1
         },
         {
             "appId": 4001890,
