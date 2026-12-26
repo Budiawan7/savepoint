@@ -1,0 +1,1599 @@
+{
+ "metadata": {
+  "extractionTimestamp": "2026-12-25T19:47:46.327Z"
+ },
+ "owned": 465,
+ "games": [
+  {
+   "appId": 282800,
+   "name": "100% Orange Juice",
+   "icon": "baaf4be38deeb8a631567ee6c651ca23b65c834a",
+   "stats": true
+  },
+  {
+   "appId": 410110,
+   "name": "12 is Better Than 6",
+   "icon": "44d90be23a56866578e405250e6658f6270ba6d7",
+   "stats": true
+  },
+  {
+   "appId": 772470,
+   "name": "8-in-1 IQ Scale Bundle",
+   "icon": "9e0f21c1d07b0e5c93e9ece1eb922b841c34a8c5",
+   "stats": true
+  },
+  {
+   "appId": 2835590,
+   "name": "8AM",
+   "icon": "44bd7fad168e4390dcf06499d890c1bcdf057aa5",
+   "stats": true
+  },
+  {
+   "appId": 503560,
+   "name": "911 Operator",
+   "icon": "823158b3e81e69f1fb9c355c86f05655575e6317",
+   "stats": true
+  },
+  {
+   "appId": 1201270,
+   "name": "A Space for the Unbound",
+   "icon": "e267de500ad0a05566020f2ae7b219fc709b8d70",
+   "stats": true
+  },
+  {
+   "appId": 371140,
+   "name": "Aegis Defenders",
+   "icon": "cad07b03cccb3aa0d727a9ca56c74fefa62d722c",
+   "stats": true
+  },
+  {
+   "appId": 226840,
+   "name": "Age of Wonders III",
+   "icon": "06f134e787a2dd9022c0e8514ab918f4530665a8",
+   "stats": true
+  },
+  {
+   "appId": 108710,
+   "name": "Alan Wake",
+   "icon": "ec7953511aaaf5a2c2093b872b5b43c6cab56462",
+   "stats": true
+  },
+  {
+   "appId": 202750,
+   "name": "Alan Wake's American Nightmare",
+   "icon": "313aabf37ed0b521ad969d3fe21768d31300f1ca",
+   "stats": true
+  },
+  {
+   "appId": 504390,
+   "name": "Along the Edge",
+   "icon": "3ca91af714b05e9bb192cffd18fe0b5fb9d9ff71",
+   "stats": true
+  },
+  {
+   "appId": 828910,
+   "name": "aMAZE Frozen",
+   "icon": "eaa1bae773eea5b1c163171fe36e41dde6583d91",
+   "stats": true
+  },
+  {
+   "appId": 806850,
+   "name": "aMAZE Gears",
+   "icon": "c8fede86737076dbbdca93ce0aadb719611f12e1",
+   "stats": true
+  },
+  {
+   "appId": 302190,
+   "name": "Amerzone: The Explorer’s Legacy (1999)",
+   "icon": "d6ff9aa52c570e15342b487a6048539bdb182074"
+  },
+  {
+   "appId": 325180,
+   "name": "AppGameKit Classic",
+   "icon": "56b06e662e5ffa0f3c1a8248ea0a15bdd4760498"
+  },
+  {
+   "appId": 346110,
+   "name": "ARK: Survival Evolved",
+   "icon": "fef1799533131c10f538d2dd697bbbd89e663265",
+   "stats": true
+  },
+  {
+   "appId": 407530,
+   "name": "ARK: Survival Of The Fittest",
+   "icon": "807c673cddebbfee0700a947a75f4872ad136e9b"
+  },
+  {
+   "appId": 753660,
+   "name": "AtmaSphere",
+   "icon": "0f3559c8e03858f975a1d2ab7dfb7a06a60d06de",
+   "stats": true
+  },
+  {
+   "appId": 1239260,
+   "name": "Barro F",
+   "icon": "369171678613588061f9134405d4c34621c696f7",
+   "stats": true
+  },
+  {
+   "appId": 1238860,
+   "name": "Battlefield 4™",
+   "icon": "fe0bd4bd2adde978ca411a4b2725c1b6d72717ef",
+   "stats": true
+  },
+  {
+   "appId": 1238810,
+   "name": "Battlefield™ V",
+   "icon": "23ded6a957b5ec7525679c2e7bdac90c0653dbc8",
+   "stats": true
+  },
+  {
+   "appId": 544610,
+   "name": "Battlestar Galactica Deadlock",
+   "icon": "9f04e46ee137eac4bcd300c566c91c858abb3c55",
+   "stats": true
+  },
+  {
+   "appId": 529440,
+   "name": "Behold the Kickmen",
+   "icon": "457066286c2e782a62e4dd2fd640abf9cf450068",
+   "stats": true
+  },
+  {
+   "appId": 7670,
+   "name": "BioShock (2007)",
+   "icon": "9a7c9f640a76e6a32592277dbbc36a0f6da05372"
+  },
+  {
+   "appId": 8850,
+   "name": "BioShock 2",
+   "icon": "f5eda925c0e57373aaea4cae17b6f175115a8d54",
+   "stats": true
+  },
+  {
+   "appId": 409720,
+   "name": "BioShock 2 Remastered",
+   "icon": "97527a02b36f8ac4aba21005c2d953cc908a08e1",
+   "stats": true
+  },
+  {
+   "appId": 582660,
+   "name": "Black Desert",
+   "icon": "bf5ccace0a692720984827bf042143d0d4b28a42"
+  },
+  {
+   "appId": 836620,
+   "name": "Black Desert (Retired)",
+   "icon": "fd76e9933c56ebb5536b0396cfdf7c2dcd3e029c"
+  },
+  {
+   "appId": 729660,
+   "name": "Blackout Z: Slaughterhouse Edition",
+   "icon": "828b0f036c3cd341ca469a930e0331489dbfee50",
+   "stats": true
+  },
+  {
+   "appId": 391140,
+   "name": "Blast-off",
+   "icon": "45aaf5bbdbb672c3b1e8ea555b423d8fee776853",
+   "stats": true
+  },
+  {
+   "appId": 324510,
+   "name": "Boundless",
+   "icon": "61e849771ba74e5b0c5fdaf0245ad88150e9a594",
+   "stats": true
+  },
+  {
+   "appId": 738520,
+   "name": "Breathedge",
+   "icon": "be75f36a24abb31bfbbf1220e801c61ed477c03a",
+   "stats": true
+  },
+  {
+   "appId": 390290,
+   "name": "Bulb Boy",
+   "icon": "a0ccda9024776e5c193521da14f3eab555754f1b",
+   "stats": true
+  },
+  {
+   "appId": 2218460,
+   "name": "Bunny Guys!",
+   "icon": "ccdf521a210177005f1af13603930b15df7ab1fe",
+   "stats": true
+  },
+  {
+   "appId": 2000950,
+   "name": "Call of Duty®: Modern Warfare®",
+   "icon": "dec4f33dfa8c3a47cfadb3a8ef0629740caa536d",
+   "stats": true
+  },
+  {
+   "appId": 204450,
+   "name": "Call of Juarez Gunslinger",
+   "icon": "b9a00d132852719cd6e6c2be3f3d0fdf669ed7ce",
+   "stats": true
+  },
+  {
+   "appId": 1515950,
+   "name": "Capcom Arcade Stadium",
+   "icon": "2715c826a625a0cac409491c1982a459a71f7349",
+   "stats": true
+  },
+  {
+   "appId": 645630,
+   "name": "Car Mechanic Simulator 2018",
+   "icon": "f793ad58cbe121b079a40f9e560ad6d957ede22d",
+   "stats": true
+  },
+  {
+   "appId": 1741160,
+   "name": "Catch Me!",
+   "icon": "caa9b7cf131612342cef31868eff35a7338964f0",
+   "stats": true
+  },
+  {
+   "appId": 462960,
+   "name": "Caveman World: Mountains of Unga Boonga",
+   "icon": "5130f6baae2836a2f6c1738c6998da9ddd481b53",
+   "stats": true
+  },
+  {
+   "appId": 220740,
+   "name": "Chaos on Deponia",
+   "icon": "6366cdcc4c5cf0fdecea4d1906ac14854274328a",
+   "stats": true
+  },
+  {
+   "appId": 1454730,
+   "name": "Chenso Club",
+   "icon": "141b158916f97a467f5780c1e1d3afc468d388b3",
+   "stats": true
+  },
+  {
+   "appId": 330020,
+   "name": "Children of Morta",
+   "icon": "29e179c5c7ac3aa6d3fb15ca5b19fd1124af4e7b",
+   "stats": true
+  },
+  {
+   "appId": 678960,
+   "name": "CODE VEIN",
+   "icon": "e9c6697e32bc165ef0e46768079ed34a28633069",
+   "stats": true
+  },
+  {
+   "appId": 914800,
+   "name": "Coffee Talk",
+   "icon": "49d266aef4f1f54f7b721ccce0264067cea797c0",
+   "stats": true
+  },
+  {
+   "appId": 1663220,
+   "name": "Coffee Talk Episode 2: Hibiscus & Butterfly",
+   "icon": "8973265a37400855f615b555e70574330c1f2638",
+   "stats": true
+  },
+  {
+   "appId": 231430,
+   "name": "Company of Heroes 2",
+   "icon": "5e7e1866fb4f33a17393b0441cd1c750dbd91c5f",
+   "stats": true
+  },
+  {
+   "appId": 247020,
+   "name": "Cook, Serve, Delicious!",
+   "icon": "147c902c85b3e96d834932f692122bb228bf8233",
+   "stats": true
+  },
+  {
+   "appId": 386620,
+   "name": "Cook, Serve, Delicious! 2!!",
+   "icon": "0ff9cc360bce3fe37d00629dac02ef8afc93ee92",
+   "stats": true
+  },
+  {
+   "appId": 1000030,
+   "name": "Cook, Serve, Delicious! 3?!",
+   "icon": "53f7239e8c1b8cb1090592cc1ee97d981333498e",
+   "stats": true
+  },
+  {
+   "appId": 447700,
+   "name": "Crystal Crisis",
+   "icon": "568c6e789a8387ae17a4aa3dc206ce05256d6b70",
+   "stats": true
+  },
+  {
+   "appId": 440760,
+   "name": "Cube Destroyer",
+   "icon": "4dd92cd99374b92e1cc42175a01848c34d930a2b"
+  },
+  {
+   "appId": 29900,
+   "name": "Dark Sector",
+   "icon": "e1eede77996260a65a37d3610634ed88a0b6a6db"
+  },
+  {
+   "appId": 939100,
+   "name": "Darksburg",
+   "icon": "92233299ccfeabd68a0e86171e588973c225768d",
+   "stats": true
+  },
+  {
+   "appId": 710920,
+   "name": "Darksiders Genesis",
+   "icon": "bc17b70c4360207b64d6d0b278d04291bafed2e3",
+   "stats": true
+  },
+  {
+   "appId": 384310,
+   "name": "Dead In Bermuda",
+   "icon": "477e57c98ce82c2be8efa35cbdc0ed8cf1c8437a",
+   "stats": true
+  },
+  {
+   "appId": 1693980,
+   "name": "Dead Space",
+   "icon": "3368d467f4f60f9f07ec4c206a22184fae060be2",
+   "stats": true
+  },
+  {
+   "appId": 1422450,
+   "name": "Deadlock",
+   "icon": "f6da1420a173324d49bcd470fa3eee781ad0fa5e"
+  },
+  {
+   "appId": 520720,
+   "name": "Dear Esther: Landmark Edition",
+   "icon": "886a70c7c78c240da7daa1de01490b44c9855f89",
+   "stats": true
+  },
+  {
+   "appId": 1850570,
+   "name": "DEATH STRANDING DIRECTOR'S CUT",
+   "icon": "dd1abd2566c95d1e89408570719657a663591f8f",
+   "stats": true
+  },
+  {
+   "appId": 214340,
+   "name": "Deponia",
+   "icon": "48a94d33cae6065b0bedf7eefd01bd5321c7c729",
+   "stats": true
+  },
+  {
+   "appId": 421050,
+   "name": "Deponia Doomsday",
+   "icon": "6a4fd120d416a803f295de210637e6bc665ad2b6",
+   "stats": true
+  },
+  {
+   "appId": 699920,
+   "name": "Despotism 3k",
+   "icon": "be7dca32438ad6df7980047500b0c1a1898fc9fa",
+   "stats": true
+  },
+  {
+   "appId": 919220,
+   "name": "Destiny or Fate",
+   "icon": "cf863ffed3dcc7e593c210808bcf22779a988d12",
+   "stats": true
+  },
+  {
+   "appId": 631510,
+   "name": "Devil May Cry HD Collection",
+   "icon": "297594be98c289527e4234e217e1cfe6ede20400",
+   "stats": true
+  },
+  {
+   "appId": 403640,
+   "name": "Dishonored 2",
+   "icon": "6d6bac950a234764a353c518607dcd01973f5b65",
+   "stats": true
+  },
+  {
+   "appId": 569610,
+   "name": "Distant Space",
+   "icon": "1cfe852a7e1054108d50d2a3b28219411b776bc4",
+   "stats": true
+  },
+  {
+   "appId": 3463050,
+   "name": "Dreams of Aether",
+   "icon": "151533a4399834c2729160a9e418c593920b4a90",
+   "stats": true
+  },
+  {
+   "appId": 1070580,
+   "name": "Drift86",
+   "icon": "4a23c4e85e64d2d41d287bded0047b0762cf65e8",
+   "stats": true
+  },
+  {
+   "appId": 556130,
+   "name": "Drones, The Human Condition",
+   "icon": "e8924f0912fd03de1e3d8c1e917bbe4d90c4488a",
+   "stats": true
+  },
+  {
+   "appId": 1086640,
+   "name": "Dude Simulator 3",
+   "icon": "7cb39b7ee81ca2b6ddc53006e82b58800d3847a8"
+  },
+  {
+   "appId": 249050,
+   "name": "Dungeon of the ENDLESS™",
+   "icon": "19f66db5192b05b71068dd243729c3d8b0d71f65",
+   "stats": true
+  },
+  {
+   "appId": 6100,
+   "name": "Eets",
+   "icon": "fbaf69a669637c8bd5cebdd9a8f06b4f37831235"
+  },
+  {
+   "appId": 2287330,
+   "name": "Empire of the Ants",
+   "icon": "8bbcc7c7f279990baa8c3ad94d5fd9de6cbe2041",
+   "stats": true
+  },
+  {
+   "appId": 289130,
+   "name": "ENDLESS Legend™",
+   "icon": "02277be6b9b09671b857948006316057974d7036",
+   "stats": true
+  },
+  {
+   "appId": 1390670,
+   "name": "Escape from Naraka",
+   "icon": "c829148def4865c582c14852a9ecd46accdcdff7",
+   "stats": true
+  },
+  {
+   "appId": 1020470,
+   "name": "Evoland Legendary Edition",
+   "icon": "6b564bfe80bccfcadbb54881e21c3cdf582b1d1b",
+   "stats": true
+  },
+  {
+   "appId": 737800,
+   "name": "F1 2018",
+   "icon": "6bde4fea9075bf74379941d696004e7b356c5af2",
+   "stats": true
+  },
+  {
+   "appId": 377160,
+   "name": "Fallout 4",
+   "icon": "779c4356ebe32af2af7c9f0bbba595dfe872cd7f",
+   "stats": true
+  },
+  {
+   "appId": 1836200,
+   "name": "Fallout 76 Public Test Server",
+   "icon": "e153521098b536cc1ca5a79e03031533c44a6b05"
+  },
+  {
+   "appId": 1025440,
+   "name": "Fantasy General II",
+   "icon": "bd5ca49b57cdf52990701a4ca22036b0e1fdbbf5",
+   "stats": true
+  },
+  {
+   "appId": 13520,
+   "name": "Far Cry",
+   "icon": "76f5a80c061ffb5553619fc2b54e6e3a44dfd0fb"
+  },
+  {
+   "appId": 19900,
+   "name": "Far Cry 2",
+   "icon": "c73f0c967f77518128c6f2a3f0c4069ff49b1441"
+  },
+  {
+   "appId": 660160,
+   "name": "Field of Glory II",
+   "icon": "69e42fb6bde64f155cd5efc2f5c5a4642c18e9a4",
+   "stats": true
+  },
+  {
+   "appId": 1368870,
+   "name": "Field of Glory II: Medieval",
+   "icon": "3227ee83711ae4e2f24c62be289b9c35f43b5f18",
+   "stats": true
+  },
+  {
+   "appId": 493540,
+   "name": "Figment",
+   "icon": "2715c4d5cba6b7f5a3a4b403a9723d86d8c68ea4",
+   "stats": true
+  },
+  {
+   "appId": 1101140,
+   "name": "Fishing Adventure",
+   "icon": "4c873886c70920b544f9e619d120887dd5742700"
+  },
+  {
+   "appId": 963000,
+   "name": "Frog Detective 1: The Haunted Island",
+   "icon": "4e541e06cc4c3cdb6dd1918fe6cfa37ea30b48f6",
+   "stats": true
+  },
+  {
+   "appId": 1047220,
+   "name": "Frog Detective 2: The Case of the Invisible Wizard",
+   "icon": "3e137e26a61755e5c3ac463bb8044a6fb69b9f0b",
+   "stats": true
+  },
+  {
+   "appId": 328600,
+   "name": "Frozen Synapse Prime",
+   "icon": "e8ad6972470519091f8c9e60e6a2dde488bd3153",
+   "stats": true
+  },
+  {
+   "appId": 1142500,
+   "name": "Fun with Ragdolls: The Game",
+   "icon": "f99255f8df7bc06abb21bf94f2e9ecf7bc8b3b8f"
+  },
+  {
+   "appId": 465200,
+   "name": "Fury Unleashed",
+   "icon": "537c74691750b8a0b9fad10023d64779835989b8",
+   "stats": true
+  },
+  {
+   "appId": 266310,
+   "name": "GameGuru Classic",
+   "icon": "07c5b9b14641c60336cb89f05531f077dea2936a"
+  },
+  {
+   "appId": 1085510,
+   "name": "Garfield Kart - Furious Racing",
+   "icon": "dbb7640f3d7b8027eadf708d899031390b1fe694",
+   "stats": true
+  },
+  {
+   "appId": 704270,
+   "name": "Generation Zero®",
+   "icon": "8e55fc5328374be6e476a6f97ee4e4209de272cf",
+   "stats": true
+  },
+  {
+   "appId": 555000,
+   "name": "GOAT OF DUTY",
+   "icon": "db089f15dc9d6efaa71611985c9826641acc2170",
+   "stats": true
+  },
+  {
+   "appId": 1245430,
+   "name": "Golden Light",
+   "icon": "4e672c5a15172ee4fb9cb344f927f28a229208c0",
+   "stats": true
+  },
+  {
+   "appId": 431240,
+   "name": "Golf With Your Friends",
+   "icon": "c6379c8ec66ac02565f1155bf3821b846164d93c",
+   "stats": true
+  },
+  {
+   "appId": 241910,
+   "name": "Goodbye Deponia",
+   "icon": "591793052b14fe6f1233e28056fdab998329f54c",
+   "stats": true
+  },
+  {
+   "appId": 12100,
+   "name": "Grand Theft Auto III",
+   "icon": "646c4b3bc16b6726e190b7a29717c4b71f9abc7d"
+  },
+  {
+   "appId": 12230,
+   "name": "Grand Theft Auto III"
+  },
+  {
+   "appId": 12110,
+   "name": "Grand Theft Auto: Vice City",
+   "icon": "5f7423da14152cfbe201103ceba3112988624a98"
+  },
+  {
+   "appId": 12240,
+   "name": "Grand Theft Auto: Vice City"
+  },
+  {
+   "appId": 599140,
+   "name": "Graveyard Keeper",
+   "icon": "b37ef6d7eb243b4d9fc017dec7bc11b234f34cc2",
+   "stats": true
+  },
+  {
+   "appId": 858710,
+   "name": "Gravity Circuit",
+   "icon": "6d05b74030eea68e4816c3c4ca565131c378d338",
+   "stats": true
+  },
+  {
+   "appId": 606880,
+   "name": "GreedFall",
+   "icon": "80c655c74f7f8f01e02e68a6583e79376dec5963",
+   "stats": true
+  },
+  {
+   "appId": 815370,
+   "name": "Green Hell",
+   "icon": "d118d766ef0107189e71b1410bebe13831b70d7b",
+   "stats": true
+  },
+  {
+   "appId": 70,
+   "name": "Half-Life",
+   "icon": "95be6d131fc61f145797317ca437c9765f24b41c"
+  },
+  {
+   "appId": 220,
+   "name": "Half-Life 2",
+   "icon": "fcfb366051782b8ebf2aa297f3b746395858cb62",
+   "stats": true
+  },
+  {
+   "appId": 320,
+   "name": "Half-Life 2: Deathmatch",
+   "icon": "795e85364189511f4990861b578084deef086cb1"
+  },
+  {
+   "appId": 360,
+   "name": "Half-Life Deathmatch: Source",
+   "icon": "40b8a62efff5a9ab356e5c56f5c8b0532c8e1aa3"
+  },
+  {
+   "appId": 976730,
+   "name": "Halo: The Master Chief Collection",
+   "icon": "196a45d8df1981ff6b6b1872a38dc38f6c22875d",
+   "stats": true
+  },
+  {
+   "appId": 1433340,
+   "name": "Happy's Humble Burger Farm",
+   "icon": "fce7f7d050591517802de41deff591e42d495601",
+   "stats": true
+  },
+  {
+   "appId": 960910,
+   "name": "Heavy Rain",
+   "icon": "ddc1b819a9c00d9642d290fc521e48d708af7329",
+   "stats": true
+  },
+  {
+   "appId": 747350,
+   "name": "Hellblade: Senua's Sacrifice VR Edition",
+   "icon": "8a5d8f2d1cb52b21eaf4f6609592c6634731c962",
+   "stats": true
+  },
+  {
+   "appId": 960420,
+   "name": "Hello Neighbor: Hide and Seek",
+   "icon": "f2f1932a96238972f3a6bef9d0b5079b5d30cc5d",
+   "stats": true
+  },
+  {
+   "appId": 628670,
+   "name": "Hellpoint",
+   "icon": "4febac35cbbb59355c90d22e07c651526749ff45",
+   "stats": true
+  },
+  {
+   "appId": 1608450,
+   "name": "Hellslave",
+   "icon": "733a62d2f790189f9cecb01bebf8e014a231a86e",
+   "stats": true
+  },
+  {
+   "appId": 1437820,
+   "name": "Heroes of the Three Kingdoms",
+   "icon": "1c459f04ddb6e6a7d709ed548807d059c1a4d784"
+  },
+  {
+   "appId": 785890,
+   "name": "Hexologic",
+   "icon": "7bedc0ef6e2d0fba292e2cad90d0166fb670319c",
+   "stats": true
+  },
+  {
+   "appId": 613100,
+   "name": "House Flipper",
+   "icon": "4ab6e7c49f3f0c063dfe08ab85038c979301f6dd",
+   "stats": true
+  },
+  {
+   "appId": 250400,
+   "name": "How to Survive",
+   "icon": "2c493ce76970c4d70183c17b2e44b0099f0c56d5",
+   "stats": true
+  },
+  {
+   "appId": 339800,
+   "name": "HuniePop",
+   "icon": "a49f1398797b570567b73ec5f74e2e31cc39e273",
+   "stats": true
+  },
+  {
+   "appId": 453340,
+   "name": "Hustle Cat",
+   "icon": "fb11648d78331f00cce3deb44ad51dcf4634c182",
+   "stats": true
+  },
+  {
+   "appId": 242700,
+   "name": "Injustice: Gods Among Us Ultimate Edition",
+   "icon": "4ea9f28360ca77b2ced5c8ac5545fcfc6ea8ef15",
+   "stats": true
+  },
+  {
+   "appId": 627270,
+   "name": "Injustice™ 2",
+   "icon": "8ee01e7e4bc3a7f734dfa5fa5c1ebf2da3901556",
+   "stats": true
+  },
+  {
+   "appId": 304430,
+   "name": "INSIDE",
+   "icon": "047e00c80d6aca008ce5eaaf54df4d98c822ee19",
+   "stats": true
+  },
+  {
+   "appId": 1136160,
+   "name": "Internet Cafe Simulator",
+   "icon": "8cd8224a58003e633b24f79c8ac6afe95caf4f7c",
+   "stats": true
+  },
+  {
+   "appId": 1703140,
+   "name": "Isle of Jura",
+   "icon": "56e2dd9001f5ec270f01115af28f47d8cd9bcbb1",
+   "stats": true
+  },
+  {
+   "appId": 283270,
+   "name": "Jagged Alliance Gold",
+   "icon": "86a354502320aa70da2bc7e441db5e311c7c369d"
+  },
+  {
+   "appId": 205950,
+   "name": "Jet Set Radio",
+   "icon": "884cfa9f5f615e297f8c53a2010f1b63835e44b5",
+   "stats": true
+  },
+  {
+   "appId": 1977170,
+   "name": "Jusant",
+   "icon": "ebc32b7dd0128e3efe11d5368e59404e59e46ccf",
+   "stats": true
+  },
+  {
+   "appId": 8190,
+   "name": "Just Cause 2",
+   "icon": "73582e392a2b9413fe93b011665a5b9cf26ff175",
+   "stats": true
+  },
+  {
+   "appId": 561770,
+   "name": "Just Ignore Them",
+   "icon": "b119c3d3d6d1d767a74f93f7968bdb866cab6216",
+   "stats": true
+  },
+  {
+   "appId": 399230,
+   "name": "Kitchen Simulator 2015",
+   "icon": "65588a5af0c4126351b9ef44acec2abf86dfc431"
+  },
+  {
+   "appId": 1911390,
+   "name": "Knightfall: A Daring Journey",
+   "icon": "8e09cd2255f59c3b079f31525853639fb8ad39e2"
+  },
+  {
+   "appId": 289690,
+   "name": "Lara Croft and the Temple of Osiris",
+   "icon": "920993a056262fb03a012c34ac9766350901021c",
+   "stats": true
+  },
+  {
+   "appId": 500,
+   "name": "Left 4 Dead",
+   "icon": "428df26bc35b09319e31b1ffb712487b20b3245c",
+   "stats": true
+  },
+  {
+   "appId": 978520,
+   "name": "Legend of Keepers",
+   "icon": "84fc57d09dee3845456c83398034d1ded7f40658",
+   "stats": true
+  },
+  {
+   "appId": 792710,
+   "name": "Levelhead",
+   "icon": "414ee674b21bd6f63843bc84f6b52d300042947c",
+   "stats": true
+  },
+  {
+   "appId": 48000,
+   "name": "LIMBO",
+   "icon": "463f57855017564301b17050fba73804b3bd86d6",
+   "stats": true
+  },
+  {
+   "appId": 2149010,
+   "name": "Little Nightmares Enhanced Edition",
+   "icon": "6d1326d97decbaeddca21c14daa5041d464a1a63",
+   "stats": true
+  },
+  {
+   "appId": 1580520,
+   "name": "Lost Eidolons",
+   "icon": "9ef973673c526ae64f89e0e1d1a4763c35968b60",
+   "stats": true
+  },
+  {
+   "appId": 40990,
+   "name": "Mafia",
+   "icon": "3c86a0fd4f94a97b6f4ce31b5c31532e2098fe7b"
+  },
+  {
+   "appId": 209630,
+   "name": "Magrunner: Dark Pulse",
+   "icon": "bd8b700d77e479696eaef762fc80097e4ae5e8e2",
+   "stats": true
+  },
+  {
+   "appId": 12130,
+   "name": "Manhunt",
+   "icon": "0d0badb2139b9ec04f8dca602853f9f474c0bef0"
+  },
+  {
+   "appId": 997070,
+   "name": "Marvel's Avengers - The Definitive Edition",
+   "icon": "86a7b69906c6ed25d52822bcd3f8831f0876e9d3",
+   "stats": true
+  },
+  {
+   "appId": 12140,
+   "name": "Max Payne",
+   "icon": "341d6de6e749fb2889ea046f57702f547853a464"
+  },
+  {
+   "appId": 7830,
+   "name": "Men of War",
+   "icon": "325ee6e1a1382177064a1b4628dfd94d93ef0cbd"
+  },
+  {
+   "appId": 64000,
+   "name": "Men of War: Assault Squad",
+   "icon": "c8b86c3d1bbe28155b93efbf02a5905df13a50fa",
+   "stats": true
+  },
+  {
+   "appId": 204860,
+   "name": "Men of War: Condemned Heroes",
+   "icon": "285bf54d802f36d79bd903226ee4ed597da87a02",
+   "stats": true
+  },
+  {
+   "appId": 3130,
+   "name": "Men of War: Red Tide",
+   "icon": "adb9ffe400f8279ccbf8a7109857761976372369"
+  },
+  {
+   "appId": 63940,
+   "name": "Men of War: Vietnam",
+   "icon": "2c006ca4ab0af53eed395b77812caaa45c146320",
+   "stats": true
+  },
+  {
+   "appId": 43110,
+   "name": "Metro 2033",
+   "icon": "a70fe6dc214f24107d20596f3040dbfa220ed42d",
+   "stats": true
+  },
+  {
+   "appId": 412020,
+   "name": "Metro Exodus",
+   "icon": "f9863ed0ffc717b130744488f088ae95fe6e9bd8",
+   "stats": true
+  },
+  {
+   "appId": 1449560,
+   "name": "Metro Exodus Enhanced Edition",
+   "icon": "f9863ed0ffc717b130744488f088ae95fe6e9bd8",
+   "stats": true
+  },
+  {
+   "appId": 43160,
+   "name": "Metro: Last Light Complete Edition",
+   "icon": "7b84b80d2cebe41ba87c59b28e2473d3b33e797d",
+   "stats": true
+  },
+  {
+   "appId": 356190,
+   "name": "Middle-earth™: Shadow of War™",
+   "icon": "316c479e5d51d21e15eb8f82338fce82c42c4115",
+   "stats": true
+  },
+  {
+   "appId": 481870,
+   "name": "Mini Thief",
+   "icon": "80df03476ae26bb8b20df00e5de0acc1fbb1792a",
+   "stats": true
+  },
+  {
+   "appId": 585690,
+   "name": "Minimalism",
+   "icon": "7c42783fcca64ee838bafc8a823af8b883ad0cf3",
+   "stats": true
+  },
+  {
+   "appId": 489520,
+   "name": "Minion Masters",
+   "icon": "ad87d123224d786a413a6021ddaf9257e26c0a28",
+   "stats": true
+  },
+  {
+   "appId": 606150,
+   "name": "Moonlighter",
+   "icon": "13ffc570ce5bbe6a5a0c0eec567b87dab07cae25",
+   "stats": true
+  },
+  {
+   "appId": 1331910,
+   "name": "Morkredd",
+   "icon": "274978aff0d8db4b46c208df3e0b216c1a26f78c",
+   "stats": true
+  },
+  {
+   "appId": 307780,
+   "name": "Mortal Kombat X",
+   "icon": "f3137c23413b98a9091a217e16ccc5e477a2a88e",
+   "stats": true
+  },
+  {
+   "appId": 774171,
+   "name": "Muse Dash",
+   "icon": "116c4098769bb51aed2d654f2943771b68c29afa",
+   "stats": true
+  },
+  {
+   "appId": 613900,
+   "name": "Museum of Other Realities",
+   "icon": "3cb3c9033a81122b2c262cfee741bb7053bcbba6"
+  },
+  {
+   "appId": 640700,
+   "name": "Narvas",
+   "icon": "345f20d9939d75e6e73195b9f4b0997029de451f"
+  },
+  {
+   "appId": 1222680,
+   "name": "Need for Speed™ Heat",
+   "icon": "98a96955403db8eeed026bc5ff04e51e3329f1b0",
+   "stats": true
+  },
+  {
+   "appId": 624690,
+   "name": "NEXT JUMP: Shmup Tactics",
+   "icon": "c31aa58c0d3f7ccfbf99bfd81918e4767641be82",
+   "stats": true
+  },
+  {
+   "appId": 219950,
+   "name": "NiGHTS into Dreams...",
+   "icon": "630fb86750aaa5d9ca713df086fa93d9804e9f02",
+   "stats": true
+  },
+  {
+   "appId": 485450,
+   "name": "Ninja Stealth",
+   "icon": "445001aca721a3601d0f8751321d76145afa55af",
+   "stats": true
+  },
+  {
+   "appId": 1634080,
+   "name": "Nocturnal",
+   "icon": "e1e2321cd4b6c89c46ab3ba0d59bd9523fc89c1c",
+   "stats": true
+  },
+  {
+   "appId": 1200580,
+   "name": "One Gun Guy",
+   "icon": "112744df8d62d560790e3bc3a64fb0d745bde331",
+   "stats": true
+  },
+  {
+   "appId": 862740,
+   "name": "OneShift",
+   "icon": "08a62a0091858d0f75489c3d420e6f7a22434ab9",
+   "stats": true
+  },
+  {
+   "appId": 1057090,
+   "name": "Ori and the Will of the Wisps",
+   "icon": "ea50b151bb1e2c39e7bdd3ff4f8cc5e8738d6983",
+   "stats": true
+  },
+  {
+   "appId": 238320,
+   "name": "Outlast",
+   "icon": "46bd3df92d4693d3b2af113bf8f31c2cbdadb20a",
+   "stats": true
+  },
+  {
+   "appId": 3550490,
+   "name": "Overcome Your Fears - Caretaker",
+   "icon": "c88651c70b22e19c144be71e70afcdd77cd3a5ff",
+   "stats": true
+  },
+  {
+   "appId": 441380,
+   "name": "PAC-MAN™ CHAMPIONSHIP EDITION 2",
+   "icon": "782fe2de0839f6898e2dc1d220f9ed229563a9d3",
+   "stats": true
+  },
+  {
+   "appId": 1623730,
+   "name": "Palworld",
+   "icon": "f5523077a8f4c923c2e8d8c17794b3319035fa73",
+   "stats": true
+  },
+  {
+   "appId": 610570,
+   "name": "Paradox Soul",
+   "icon": "c6279c40ef6ab4e794eafd61e61be4f6f5f2f270"
+  },
+  {
+   "appId": 3017580,
+   "name": "Paragnosia",
+   "icon": "9df3af59ed011e66716c75adda6c0ef97513d3f5",
+   "stats": true
+  },
+  {
+   "appId": 2796010,
+   "name": "Party Club",
+   "icon": "a80c96dde162ef5ed25704384b6e312b6b6cddf9",
+   "stats": true
+  },
+  {
+   "appId": 1181400,
+   "name": "Path of Giants",
+   "icon": "63899520cf222039c2b4435d0fcad87a35ed420c",
+   "stats": true
+  },
+  {
+   "appId": 1013310,
+   "name": "Peaky Blinders: Mastermind",
+   "icon": "24997e842758136564aba8ebdd07d9572b3a395e",
+   "stats": true
+  },
+  {
+   "appId": 3144950,
+   "name": "Pet Lands",
+   "icon": "e76f32ecbc3baeae416bbd38abda77b60ea8cb8e"
+  },
+  {
+   "appId": 647280,
+   "name": "Pixel Shooter",
+   "icon": "74cec27385a17e5d216d07c4cf6f507f8df07eb0",
+   "stats": true
+  },
+  {
+   "appId": 590870,
+   "name": "Planetoid",
+   "icon": "98dd820ada16b912ab5f7b0b6c3c3c651dee9b5d"
+  },
+  {
+   "appId": 3590,
+   "name": "Plants vs. Zombies: Game of the Year",
+   "icon": "d2a9c24de11210560f579e7fd9303960c5060155",
+   "stats": true
+  },
+  {
+   "appId": 1455900,
+   "name": "Plunder Panic",
+   "icon": "8356fd47e11e23ecd2f3f345e6ee5e864005ef15",
+   "stats": true
+  },
+  {
+   "appId": 367450,
+   "name": "Poly Bridge",
+   "icon": "7bc695b845364099d87469c2d9074a3782c68638",
+   "stats": true
+  },
+  {
+   "appId": 1986840,
+   "name": "POPGOES Arcade",
+   "icon": "2c5c3a28957eee4cf23daf600f20fa85c3a02772",
+   "stats": true
+  },
+  {
+   "appId": 400,
+   "name": "Portal",
+   "icon": "cfa928ab4119dd137e50d728e8fe703e4e970aff",
+   "stats": true
+  },
+  {
+   "appId": 388160,
+   "name": "Project Druid - 2D Labyrinth Explorer-",
+   "icon": "fc837909078fd0c0dfa136aedcd366a4f846b919"
+  },
+  {
+   "appId": 539460,
+   "name": "Puzzle Cube",
+   "icon": "d6560419bdd24ef024b65f1f0fecb2cf9f1e9fe5",
+   "stats": true
+  },
+  {
+   "appId": 351510,
+   "name": "Quiplash",
+   "icon": "5e089d7b28f730310523c1ce4139ccee230dbd55",
+   "stats": true
+  },
+  {
+   "appId": 1140630,
+   "name": "Red Wings",
+   "icon": "0c38be3e9bbfa95c9fcea6d8c6c794c705a47fab",
+   "stats": true
+  },
+  {
+   "appId": 941570,
+   "name": "Relicta",
+   "icon": "4c6c663c7d7e37faacd52ec1bce4243fd23a0374",
+   "stats": true
+  },
+  {
+   "appId": 1282100,
+   "name": "Remnant II",
+   "icon": "7223e40d6e1d9a25db48cce857d1b83c5f2c5704",
+   "stats": true
+  },
+  {
+   "appId": 633360,
+   "name": "Remothered: Tormented Fathers",
+   "icon": "c3e2e34bccda6c2ec494c123739c19560dfc7298",
+   "stats": true
+  },
+  {
+   "appId": 760810,
+   "name": "Retimed",
+   "icon": "6813b2267aef8a465a639e0ec8ec1fd8f28ea5f7",
+   "stats": true
+  },
+  {
+   "appId": 1337520,
+   "name": "Risk of Rain Returns",
+   "icon": "0c22133e147cd4d0caefadd7e80e29b078779bed",
+   "stats": true
+  },
+  {
+   "appId": 220700,
+   "name": "RPG Maker VX Ace",
+   "icon": "a3dff4fdcaf4c339b980d6f4820f2bbc71b5e978",
+   "stats": true
+  },
+  {
+   "appId": 235900,
+   "name": "RPG Maker XP",
+   "icon": "d4fae8dbf49b2d8fda0aa9d74323529e41d200a2"
+  },
+  {
+   "appId": 435120,
+   "name": "Rusty Lake Hotel",
+   "icon": "0ed54f72d51f8090bb2ab0f6467bd85ca25ddefc",
+   "stats": true
+  },
+  {
+   "appId": 813540,
+   "name": "Scheming Through The Zombie Apocalypse: The Beginning",
+   "icon": "3138e1c654922fd57f59f91e6579a975aabc4ecc",
+   "stats": true
+  },
+  {
+   "appId": 34270,
+   "name": "SEGA Mega Drive & Genesis Classics",
+   "icon": "2cda9462fbaf9309e5aedce99ad8452adf8a40bd",
+   "stats": true
+  },
+  {
+   "appId": 635850,
+   "name": "Sentience: The Android's Tale",
+   "icon": "33259f043955e57cbd736debcdd53935bea5d370",
+   "stats": true
+  },
+  {
+   "appId": 750920,
+   "name": "Shadow of the Tomb Raider",
+   "icon": "7db38cff16091c9c058892fcfeee102a6ed589d9",
+   "stats": true
+  },
+  {
+   "appId": 359840,
+   "name": "Shift Happens",
+   "icon": "4babaa40ec39ec666b12b54487578770a178a657",
+   "stats": true
+  },
+  {
+   "appId": 1076280,
+   "name": "Showdown Bandit",
+   "icon": "07bd97df0dd2ad7bc9f8178eeb2cb057fadff8df",
+   "stats": true
+  },
+  {
+   "appId": 976700,
+   "name": "Size Matters",
+   "icon": "70821389b2e3a4448166bb05e2f5fb2ab5919b5e",
+   "stats": true
+  },
+  {
+   "appId": 307690,
+   "name": "Sleeping Dogs: Definitive Edition",
+   "icon": "8ef5e84ffbd9a4b3fb28d308073bccb415fc25ab",
+   "stats": true
+  },
+  {
+   "appId": 1144770,
+   "name": "SLUDGE LIFE",
+   "icon": "c7c37f9a727184643a721f929fdcff878e818c84",
+   "stats": true
+  },
+  {
+   "appId": 740240,
+   "name": "Snake Eyes Dungeon",
+   "icon": "ce1c2c221950e310de7fd8425f573e4dced5c113",
+   "stats": true
+  },
+  {
+   "appId": 1176710,
+   "name": "Space Crew: Legendary Edition",
+   "icon": "c1c0a0c7c7dae3525bc6a4bb07bc0bd69bc62ab0",
+   "stats": true
+  },
+  {
+   "appId": 431710,
+   "name": "Space Pilgrim Episode II: Epsilon Indi",
+   "icon": "0f522f5ab91944db924bfae08d0fa76bcea026de",
+   "stats": true
+  },
+  {
+   "appId": 571310,
+   "name": "SteamWorld Dig 2",
+   "icon": "dd93b3ef55eca4f9b30dac04450bf03fed2c31a6",
+   "stats": true
+  },
+  {
+   "appId": 619700,
+   "name": "Steel Rats",
+   "icon": "ce4d4ba2b2940f77f69834fde9a50d6840881677",
+   "stats": true
+  },
+  {
+   "appId": 2792610,
+   "name": "Stickman Killing Zombie",
+   "icon": "50352563f217fdb321d4c2f72da144bf255ec334",
+   "stats": true
+  },
+  {
+   "appId": 1063490,
+   "name": "Still There",
+   "icon": "ab4bb1eb4afde90c8824ebf9e5a53caf1ca92bd3",
+   "stats": true
+  },
+  {
+   "appId": 312670,
+   "name": "Strange Brigade",
+   "icon": "328f1ee6525320b82ad06033da1e0194a9ae0436",
+   "stats": true
+  },
+  {
+   "appId": 1035560,
+   "name": "Struggling",
+   "icon": "d89908b292dd9d8ba77471ab52315b8386760f58",
+   "stats": true
+  },
+  {
+   "appId": 464920,
+   "name": "Surviving Mars",
+   "icon": "6c0bbf943ed725a16304161b89061ac1d37f6a2a",
+   "stats": true
+  },
+  {
+   "appId": 46500,
+   "name": "Syberia",
+   "icon": "bd19a0149639c539662f8bfc6086623dcd517214"
+  },
+  {
+   "appId": 46510,
+   "name": "Syberia 2",
+   "icon": "7648a84341ef713722ca5a33a962defe39f3e5b8"
+  },
+  {
+   "appId": 838410,
+   "name": "Tabletop Playground",
+   "icon": "bdb673f102e0284e6b694443fac41479399effce",
+   "stats": true
+  },
+  {
+   "appId": 3587490,
+   "name": "Terrors to Unveil - Day Off",
+   "icon": "15dae077fd195a8ee52989d3e2271fd1ceeda156",
+   "stats": true
+  },
+  {
+   "appId": 443910,
+   "name": "TGV Voyages Train Simulator",
+   "icon": "0528f1a6691fcb037f9a799cda9c35f0a3a26a48"
+  },
+  {
+   "appId": 250900,
+   "name": "The Binding of Isaac: Rebirth",
+   "icon": "16d46c8630499bfc54d20745ac90786a302cd643",
+   "stats": true
+  },
+  {
+   "appId": 646910,
+   "name": "The Crew 2",
+   "icon": "c627b2fa24d61b4042afbd2b183f49b9ca59bc45",
+   "stats": true
+  },
+  {
+   "appId": 460960,
+   "name": "The Deed: Dynasty",
+   "icon": "68d817a51a08c82a0afffa3008b33c38e5119ffe",
+   "stats": true
+  },
+  {
+   "appId": 94300,
+   "name": "The Dream Machine",
+   "icon": "6c876b1ffd82d9aeb59cdde2520c6939610e0acc",
+   "stats": true
+  },
+  {
+   "appId": 22320,
+   "name": "The Elder Scrolls III: Morrowind",
+   "icon": "b8c92762a15c48d39d0f24417b3706a437f5867e"
+  },
+  {
+   "appId": 268050,
+   "name": "The Evil Within",
+   "icon": "3ec11bf61b679fe85a529fc139ed90f39964a7c1",
+   "stats": true
+  },
+  {
+   "appId": 640590,
+   "name": "The LEGO® NINJAGO® Movie Video Game",
+   "icon": "e73b26c11ea3dd22910565c0621a3f511ea943d3",
+   "stats": true
+  },
+  {
+   "appId": 1272160,
+   "name": "The Life and Suffering of Sir Brante",
+   "icon": "f1d803f7f299a4539e4c294e47bbf8782e01ffff",
+   "stats": true
+  },
+  {
+   "appId": 727110,
+   "name": "The Lost Wizard",
+   "icon": "cffaffab6e66feacc6872a4a85ee0e76e320dbca"
+  },
+  {
+   "appId": 1506510,
+   "name": "The Ramp",
+   "icon": "a799861768617851f2396d71ada01819a7226ba0",
+   "stats": true
+  },
+  {
+   "appId": 1053710,
+   "name": "The Red Lantern",
+   "icon": "0efc0c5e80b66389d33981aceaf67b7309b4baec",
+   "stats": true
+  },
+  {
+   "appId": 378540,
+   "name": "The Surge",
+   "icon": "244bf4443ab17c0b7cda6fd63bc9bc0291942635",
+   "stats": true
+  },
+  {
+   "appId": 406970,
+   "name": "The Uncertain: Last Quiet Day",
+   "icon": "e93fd61da0af4423b57e9dd92e27597c9b78183f",
+   "stats": true
+  },
+  {
+   "appId": 20920,
+   "name": "The Witcher 2: Assassins of Kings Enhanced Edition",
+   "icon": "62dd5c627664df1bcabc47727c7dcd7ccab353e9",
+   "stats": true
+  },
+  {
+   "appId": 20900,
+   "name": "The Witcher: Enhanced Edition",
+   "icon": "746d1cd48fb2e57d579b05b6e9eccba95859e549"
+  },
+  {
+   "appId": 1712840,
+   "name": "Tiny Tina's Assault on Dragon Keep: A Wonderlands One-shot Adventure",
+   "icon": "244954d1c6b9516a6a14c534ad0162b36cd7cbe8",
+   "stats": true
+  },
+  {
+   "appId": 475150,
+   "name": "Titan Quest Anniversary Edition",
+   "icon": "be3384e7936f548303c77ee2abc4c9026285f554",
+   "stats": true
+  },
+  {
+   "appId": 623990,
+   "name": "Tom Clancy's Rainbow Six Siege - Test Server",
+   "icon": "20deaf466474f76f2ffdb345fe56f40fe3af74c0"
+  },
+  {
+   "appId": 365590,
+   "name": "Tom Clancy's The Division",
+   "icon": "93be9eec9ea09ee3cbc0f04de58f1c87a24b18f5",
+   "stats": true
+  },
+  {
+   "appId": 524440,
+   "name": "Tom Clancy's The Division PTS",
+   "icon": "93be9eec9ea09ee3cbc0f04de58f1c87a24b18f5"
+  },
+  {
+   "appId": 34330,
+   "name": "Total War: SHOGUN 2",
+   "icon": "2fa97296a62daf0329b3867ad6837a2289229fbb",
+   "stats": true
+  },
+  {
+   "appId": 1510580,
+   "name": "Toy Tinker Simulator",
+   "icon": "7a7c69259b7d1f622d8f7c0d34f93a85683c8fa4",
+   "stats": true
+  },
+  {
+   "appId": 706320,
+   "name": "Trivia Vault: Mini Mixed Trivia",
+   "icon": "74698583248254ff59f137a1c19e03b5169b4879",
+   "stats": true
+  },
+  {
+   "appId": 1498740,
+   "name": "Troublemaker",
+   "icon": "ee00a6a85bb251446d11b8668b861907f3d79912",
+   "stats": true
+  },
+  {
+   "appId": 616560,
+   "name": "Ultimate Epic Battle Simulator",
+   "icon": "808ec0919be68550c107fc513522633dc7656885"
+  },
+  {
+   "appId": 1035510,
+   "name": "Ultimate Zombie Defense",
+   "icon": "19ea5aca745585e84592011e0856661304167466",
+   "stats": true
+  },
+  {
+   "appId": 321270,
+   "name": "UNLOVED",
+   "icon": "209bf1dc3fa504d91b601fb06d2159dee17d72c4",
+   "stats": true
+  },
+  {
+   "appId": 3062930,
+   "name": "Unplagued",
+   "icon": "76b8f7f7e491b71766c6c7138417c3b7f7b8f52e"
+  },
+  {
+   "appId": 5711280,
+   "name": "Vampire Party",
+   "icon": "0fa7ff629242649b950b3194415bdd26b15d7da1",
+   "stats": true
+  },
+  {
+   "appId": 1063310,
+   "name": "Vane",
+   "icon": "8581aa9a0ff5ec4d52b2a62571d1a5a0d4c2f9bf",
+   "stats": true
+  },
+  {
+   "appId": 489630,
+   "name": "Warhammer 40,000: Gladius - Relics of War",
+   "icon": "ba6ea4fbeec62073763e103450e8aa7c5373d010",
+   "stats": true
+  },
+  {
+   "appId": 673880,
+   "name": "Warhammer 40,000: Mechanicus",
+   "icon": "47dfa2f06c3c27db8cb3a42813ebe4d12f291df5",
+   "stats": true
+  },
+  {
+   "appId": 1022310,
+   "name": "Warhammer Underworlds - Shadespire Edition",
+   "icon": "a9d25e962b0fdc70ddf1f18cbb4bd009876a0244",
+   "stats": true
+  },
+  {
+   "appId": 774241,
+   "name": "Warhammer: Chaosbane",
+   "icon": "6c4a006cd8b42eaccba0712e3189ff11777bd289",
+   "stats": true
+  },
+  {
+   "appId": 235540,
+   "name": "Warhammer: End Times - Vermintide",
+   "icon": "3cafd917b91d728da170dc1f80e5ef53f83a2b62",
+   "stats": true
+  },
+  {
+   "appId": 373600,
+   "name": "Weapon of Choice",
+   "icon": "16928dc115d57b622669c96a4d666a47f3023e7a",
+   "stats": true
+  },
+  {
+   "appId": 2747770,
+   "name": "Wednesdays",
+   "icon": "08d55c896ec4ed99c85c2418a6dfbbfcf49f2476"
+  },
+  {
+   "appId": 2752710,
+   "name": "WHAT THE PAK?!",
+   "icon": "bcc6b61bf63fe3ec675bb4da845006d979e6901a",
+   "stats": true
+  },
+  {
+   "appId": 1134700,
+   "name": "Wild Terra 2: New Lands",
+   "icon": "8594527d19edbfdb2ded666dd09573f4542c282f",
+   "stats": true
+  },
+  {
+   "appId": 640890,
+   "name": "Will Glow the Wisp",
+   "icon": "cda5fb3fc1f01275c79de4fa2cb1a5b03899c4c2",
+   "stats": true
+  },
+  {
+   "appId": 577740,
+   "name": "Winexy",
+   "icon": "8ec65580cb2e3d9564d1afa757c9cfc643250411",
+   "stats": true
+  },
+  {
+   "appId": 350080,
+   "name": "Wolfenstein: The Old Blood",
+   "icon": "e45bc4d7a8233546c74f1cbba4e7d7a02bfc53a0",
+   "stats": true
+  },
+  {
+   "appId": 674750,
+   "name": "Yet Another Zombie Defense HD",
+   "icon": "fe6e2e1baee2464bd3ed030a7299f3ffb76e1a4d",
+   "stats": true
+  },
+  {
+   "appId": 837880,
+   "name": "You Suck at Parking® - Complete Edition",
+   "icon": "4dce460b9d3c46066c3a4e5fcb2484acc2ebc624",
+   "stats": true
+  },
+  {
+   "appId": 640120,
+   "name": "Youropa",
+   "icon": "d38b20fc4cb843f2ae1a51fcdd561e0126bc504f",
+   "stats": true
+  },
+  {
+   "appId": 729720,
+   "name": "Zomborg",
+   "icon": "688f7515d75075f8e07b2bf7279bfccc1183cd57",
+   "stats": true
+  }
+ ]
+}
