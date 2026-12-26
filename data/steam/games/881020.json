@@ -25,7 +25,7 @@
             "iconUrl": "00ba341dcf6bc2932bc4baf02c2617b7db56f7ad.jpg",
             "iconGrayUrl": "00ba341dcf6bc2932bc4baf02c2617b7db56f7ad.jpg",
             "hidden": true,
-            "globalPct": 42.7
+            "globalPct": 42.8
         },
         {
             "apiName": "0002",
@@ -36,7 +36,7 @@
             "iconUrl": "d228c1ac4ed91f5dd61d66535b7662fa1655a1ac.jpg",
             "iconGrayUrl": "d228c1ac4ed91f5dd61d66535b7662fa1655a1ac.jpg",
             "hidden": true,
-            "globalPct": 3.5
+            "globalPct": 3.6
         },
         {
             "apiName": "0003",
@@ -47,7 +47,7 @@
             "iconUrl": "0feb30fc964b66dc75b98a3b0afc2ce99732ba31.jpg",
             "iconGrayUrl": "0feb30fc964b66dc75b98a3b0afc2ce99732ba31.jpg",
             "hidden": true,
-            "globalPct": 61.3
+            "globalPct": 61.4
         },
         {
             "apiName": "0004",
@@ -168,7 +168,7 @@
             "iconUrl": "8c65cbec839dcd2e2a58adcfa4aa727a30043f02.jpg",
             "iconGrayUrl": "8c65cbec839dcd2e2a58adcfa4aa727a30043f02.jpg",
             "hidden": true,
-            "globalPct": 76.8
+            "globalPct": 76.9
         },
         {
             "apiName": "0015",
@@ -190,7 +190,7 @@
             "iconUrl": "5f70f925f5c93451d7ce6588b2352ef2a8b91a82.jpg",
             "iconGrayUrl": "5f70f925f5c93451d7ce6588b2352ef2a8b91a82.jpg",
             "hidden": true,
-            "globalPct": 68
+            "globalPct": 68.1
         },
         {
             "apiName": "0017",
@@ -267,7 +267,7 @@
             "iconUrl": "e538de5b1c99b26da10a62d77f1f7003630e129e.jpg",
             "iconGrayUrl": "e538de5b1c99b26da10a62d77f1f7003630e129e.jpg",
             "hidden": false,
-            "globalPct": 79
+            "globalPct": 79.1
         },
         {
             "apiName": "0024",
@@ -322,7 +322,7 @@
             "iconUrl": "89a3ce7047354b455bf82cdecb1163e40096290f.jpg",
             "iconGrayUrl": "89a3ce7047354b455bf82cdecb1163e40096290f.jpg",
             "hidden": false,
-            "globalPct": 83.6
+            "globalPct": 83.7
         },
         {
             "apiName": "0029",
@@ -366,7 +366,7 @@
             "iconUrl": "7be4392494337278bc47c0e1eacb5c487c968677.jpg",
             "iconGrayUrl": "7be4392494337278bc47c0e1eacb5c487c968677.jpg",
             "hidden": false,
-            "globalPct": 75.5
+            "globalPct": 75.6
         },
         {
             "apiName": "0033",
@@ -377,7 +377,7 @@
             "iconUrl": "35d8bbfa627cec312b02a3ef31c37ecf0a9edcd0.jpg",
             "iconGrayUrl": "35d8bbfa627cec312b02a3ef31c37ecf0a9edcd0.jpg",
             "hidden": false,
-            "globalPct": 52.6
+            "globalPct": 52.7
         },
         {
             "apiName": "0034",
@@ -421,7 +421,7 @@
             "iconUrl": "858b5891d46eac74084105d60ab041b9e830deae.jpg",
             "iconGrayUrl": "858b5891d46eac74084105d60ab041b9e830deae.jpg",
             "hidden": false,
-            "globalPct": 58.9
+            "globalPct": 59
         },
         {
             "apiName": "0038",
@@ -432,7 +432,7 @@
             "iconUrl": "107d2ab0a2296f4a7e3f4122a655a2586c0555a3.jpg",
             "iconGrayUrl": "107d2ab0a2296f4a7e3f4122a655a2586c0555a3.jpg",
             "hidden": false,
-            "globalPct": 78.8
+            "globalPct": 78.9
         },
         {
             "apiName": "0039",
@@ -476,7 +476,7 @@
             "iconUrl": "5e448b5f8690fd5503364e7c094ab7408b452fff.jpg",
             "iconGrayUrl": "5e448b5f8690fd5503364e7c094ab7408b452fff.jpg",
             "hidden": false,
-            "globalPct": 65
+            "globalPct": 65.1
         },
         {
             "apiName": "0043",
@@ -487,7 +487,7 @@
             "iconUrl": "4f6970af43ef64cb212e7243554a105077baa315.jpg",
             "iconGrayUrl": "4f6970af43ef64cb212e7243554a105077baa315.jpg",
             "hidden": false,
-            "globalPct": 15
+            "globalPct": 15.1
         },
         {
             "apiName": "0044",
@@ -531,7 +531,7 @@
             "iconUrl": "443a308a0eb7f0c0d054b15109ebf8cb9d27471a.jpg",
             "iconGrayUrl": "443a308a0eb7f0c0d054b15109ebf8cb9d27471a.jpg",
             "hidden": false,
-            "globalPct": 74.3
+            "globalPct": 74.4
         },
         {
             "apiName": "0048",
@@ -553,7 +553,7 @@
             "iconUrl": "22adf24f6fa1297aa14c297dd6da4f600e123ad8.jpg",
             "iconGrayUrl": "22adf24f6fa1297aa14c297dd6da4f600e123ad8.jpg",
             "hidden": false,
-            "globalPct": 56.2
+            "globalPct": 56.3
         },
         {
             "apiName": "0050",
@@ -575,7 +575,7 @@
             "iconUrl": "aec784cf2119b5d4486cd4927a88dfc9a6071d97.jpg",
             "iconGrayUrl": "aec784cf2119b5d4486cd4927a88dfc9a6071d97.jpg",
             "hidden": false,
-            "globalPct": 30.4
+            "globalPct": 30.5
         },
         {
             "apiName": "0052",
@@ -718,7 +718,7 @@
             "iconUrl": "6dfbd8a85603f881a612c7b873a4e624a9e8632a.jpg",
             "iconGrayUrl": "6dfbd8a85603f881a612c7b873a4e624a9e8632a.jpg",
             "hidden": false,
-            "globalPct": 18
+            "globalPct": 17.9
         },
         {
             "apiName": "0065",
@@ -762,7 +762,7 @@
             "iconUrl": "83894b40813121a3c9b637d11dcc36f21082b877.jpg",
             "iconGrayUrl": "83894b40813121a3c9b637d11dcc36f21082b877.jpg",
             "hidden": false,
-            "globalPct": 1.6
+            "globalPct": 1.5
         },
         {
             "apiName": "0069",
@@ -916,7 +916,7 @@
             "iconUrl": "3befb4e923b48ca1cc03e5b3861b0b1f0be67046.jpg",
             "iconGrayUrl": "3befb4e923b48ca1cc03e5b3861b0b1f0be67046.jpg",
             "hidden": false,
-            "globalPct": 2.3
+            "globalPct": 2.2
         },
         {
             "apiName": "0083",
@@ -960,7 +960,7 @@
             "iconUrl": "56c0b3f01e36471ce1816ae3cc90d073d51ab44e.jpg",
             "iconGrayUrl": "56c0b3f01e36471ce1816ae3cc90d073d51ab44e.jpg",
             "hidden": true,
-            "globalPct": 16.8
+            "globalPct": 16.7
         },
         {
             "apiName": "0087",
@@ -1075,7 +1075,7 @@
             "unlockedAt": "2026-12-25T12:44:37.000Z",
             "iconUrl": "0feb30fc964b66dc75b98a3b0afc2ce99732ba31.jpg",
             "iconGrayUrl": "0feb30fc964b66dc75b98a3b0afc2ce99732ba31.jpg",
-            "globalPct": 61.3
+            "globalPct": 61.4
         },
         {
             "apiName": "0019",
@@ -1102,7 +1102,7 @@
             "unlockedAt": "2026-12-24T15:09:15.000Z",
             "iconUrl": "35d8bbfa627cec312b02a3ef31c37ecf0a9edcd0.jpg",
             "iconGrayUrl": "35d8bbfa627cec312b02a3ef31c37ecf0a9edcd0.jpg",
-            "globalPct": 52.6
+            "globalPct": 52.7
         },
         {
             "apiName": "0044",

@@ -25,7 +25,7 @@
             "iconUrl": "91b79cfadb3d9ef18f9dd94ed8c3052e3f0429df.jpg",
             "iconGrayUrl": "91b79cfadb3d9ef18f9dd94ed8c3052e3f0429df.jpg",
             "hidden": false,
-            "globalPct": 15.9
+            "globalPct": 16
         },
         {
             "apiName": "ACHIEVEMENT02",
@@ -124,7 +124,7 @@
             "iconUrl": "4790f504ac2e243ae3e060bc4f3408de107105c5.jpg",
             "iconGrayUrl": "4790f504ac2e243ae3e060bc4f3408de107105c5.jpg",
             "hidden": false,
-            "globalPct": 1.9
+            "globalPct": 1.8
         },
         {
             "apiName": "ACHIEVEMENT11",
@@ -399,7 +399,7 @@
             "iconUrl": "9b4fd8435a3cea37d6f347717f491c190b504622.jpg",
             "iconGrayUrl": "9b4fd8435a3cea37d6f347717f491c190b504622.jpg",
             "hidden": false,
-            "globalPct": 28.6
+            "globalPct": 28.5
         },
         {
             "apiName": "ACHIEVEMENT36",
@@ -591,6 +591,8 @@
     ],
     "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807960/c12d12ce3c7d217398d3fcad77427bfc9d57c570/header.jpg",
     "coverUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807960/5efba891507f611d94ef6685cc2af7cd0640f55d/library_capsule_2x.jpg",
+    "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807960/d8214610a813ba032348e54f0fc59b91fadab0b9/capsule_616x353_alt_assets_29.jpg",
+    "logoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807960/8676c458d98b510064a2ff9dcdc5ce6d1ff11228/logo_2x.png",
     "playtimeForever": 8373,
     "lastPlayedTs": "2026-12-25T18:10:26.000Z",
     "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2807960/3059e94fb89816fe1929a238ac2b55e8be348408.jpg",
@@ -622,7 +624,7 @@
             "unlockedAt": "2026-08-21T13:09:00.000Z",
             "iconUrl": "9b4fd8435a3cea37d6f347717f491c190b504622.jpg",
             "iconGrayUrl": "9b4fd8435a3cea37d6f347717f491c190b504622.jpg",
-            "globalPct": 28.6
+            "globalPct": 28.5
         },
         {
             "apiName": "ACHIEVEMENT11",
@@ -640,7 +642,7 @@
             "unlockedAt": "2025-12-07T13:38:02.000Z",
             "iconUrl": "4790f504ac2e243ae3e060bc4f3408de107105c5.jpg",
             "iconGrayUrl": "4790f504ac2e243ae3e060bc4f3408de107105c5.jpg",
-            "globalPct": 1.9
+            "globalPct": 1.8
         },
         {
             "apiName": "ACHIEVEMENT09",

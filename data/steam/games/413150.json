@@ -36,7 +36,7 @@
             "iconUrl": "b81de530e1de874a4add0b690d372df3ffc44ea2.jpg",
             "iconGrayUrl": "54b8d609ae49a3bfc55ba518622f7eeb155863df.jpg",
             "hidden": false,
-            "globalPct": 44.2
+            "globalPct": 44.1
         },
         {
             "apiName": "3",
@@ -80,7 +80,7 @@
             "iconUrl": "73b81a2c4c59bfdf3d87bab03cb2932b4953fe18.jpg",
             "iconGrayUrl": "e6a1ebbf79099f54f0abd7f36f45c639e7a70238.jpg",
             "hidden": false,
-            "globalPct": 40.2
+            "globalPct": 40.1
         },
         {
             "apiName": "7",
@@ -91,7 +91,7 @@
             "iconUrl": "da975460e6ca17e1cf397d598d4eb9c65502f786.jpg",
             "iconGrayUrl": "ecc68d32d9c812da5bc43676d4c3315113682f95.jpg",
             "hidden": false,
-            "globalPct": 31.9
+            "globalPct": 31.8
         },
         {
             "apiName": "9",
@@ -124,7 +124,7 @@
             "iconUrl": "8d54a60fa7642a6f48eeccc39821bce1cfc0a55d.jpg",
             "iconGrayUrl": "cc4fe12baec1205c2ca85cf72b34c1dae156ac4b.jpg",
             "hidden": false,
-            "globalPct": 22.4
+            "globalPct": 22.3
         },
         {
             "apiName": "13",
@@ -179,7 +179,7 @@
             "iconUrl": "67f2c064873468b80c57218f0992c15f7d2fe83e.jpg",
             "iconGrayUrl": "7c1023f2d0451e46774d3fe48061add05595739c.jpg",
             "hidden": false,
-            "globalPct": 42.5
+            "globalPct": 42.4
         },
         {
             "apiName": "19",
@@ -201,7 +201,7 @@
             "iconUrl": "354c8650487d1359012892dd35ac23c7d83f4266.jpg",
             "iconGrayUrl": "a5d807e92ba144baf132f396e7b147971c3a450f.jpg",
             "hidden": false,
-            "globalPct": 37.5
+            "globalPct": 37.4
         },
         {
             "apiName": "21",
@@ -278,7 +278,7 @@
             "iconUrl": "2c8433424f9e87d55b64b1ddbdcef1ea75d36d4c.jpg",
             "iconGrayUrl": "199dcfdec8d8225fec5b81a1427449ed340ee7e0.jpg",
             "hidden": false,
-            "globalPct": 44.1
+            "globalPct": 44
         },
         {
             "apiName": "29",
@@ -289,7 +289,7 @@
             "iconUrl": "ac76efc80def3d8a94b0deb8afa50acd635acb0d.jpg",
             "iconGrayUrl": "22972e08a13cc9b0314b10fd1342dbd8dd35560f.jpg",
             "hidden": false,
-            "globalPct": 31
+            "globalPct": 30.9
         },
         {
             "apiName": "30",
@@ -355,7 +355,7 @@
             "iconUrl": "d013c91bc0788fd047be29bf04447c4ada43b57c.jpg",
             "iconGrayUrl": "2d12730539cce0e1635d6242090d22e38284c27d.jpg",
             "hidden": false,
-            "globalPct": 42.9
+            "globalPct": 42.8
         },
         {
             "apiName": "Achievement_LocalLegend",
@@ -567,7 +567,7 @@
             "unlockedAt": "2026-12-13T07:57:47.000Z",
             "iconUrl": "8d54a60fa7642a6f48eeccc39821bce1cfc0a55d.jpg",
             "iconGrayUrl": "cc4fe12baec1205c2ca85cf72b34c1dae156ac4b.jpg",
-            "globalPct": 22.4
+            "globalPct": 22.3
         },
         {
             "apiName": "37",

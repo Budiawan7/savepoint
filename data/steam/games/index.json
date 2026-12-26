@@ -4163,7 +4163,7 @@
                     "unlockedAt": "2026-12-19T11:52:38.000Z",
                     "iconUrl": "acd101c88619fe8e01cbd35bb46ad1d171205d71.jpg",
                     "iconGrayUrl": "198b63366d143e3a3d17abde4d7274a5a2d7bed8.jpg",
-                    "globalPct": 20.1
+                    "globalPct": 20
                 },
                 {
                     "apiName": "ACHIEVEMENT_55",
@@ -4172,7 +4172,7 @@
                     "unlockedAt": "2026-12-19T11:52:04.000Z",
                     "iconUrl": "46e9221f87eb4131044b6ca8263bbe58a395c609.jpg",
                     "iconGrayUrl": "44cd0dfff94b3dd4b9616e15bce05b3adcca89c6.jpg",
-                    "globalPct": 23.6
+                    "globalPct": 23.5
                 },
                 {
                     "apiName": "ACHIEVEMENT_135",
@@ -4190,7 +4190,7 @@
                     "unlockedAt": "2026-12-19T10:36:24.000Z",
                     "iconUrl": "371a8efbc6ba5e16d7248c8f883270da42096bbf.jpg",
                     "iconGrayUrl": "32d03ba995ca851b0bb42b62539bac810133eaf4.jpg",
-                    "globalPct": 14.8
+                    "globalPct": 14.7
                 },
                 {
                     "apiName": "ACHIEVEMENT_134",
@@ -4199,7 +4199,7 @@
                     "unlockedAt": "2026-12-19T10:32:10.000Z",
                     "iconUrl": "43a24e9f08ddc2abd3e37837825fe2d7d255ea11.jpg",
                     "iconGrayUrl": "1483996342b036fbe9250146acb293e56a978b5c.jpg",
-                    "globalPct": 16
+                    "globalPct": 15.9
                 },
                 {
                     "apiName": "ACHIEVEMENT_101",
@@ -4208,7 +4208,7 @@
                     "unlockedAt": "2026-12-19T10:04:36.000Z",
                     "iconUrl": "34d9a1e7ab161a44261d611a59cfc02d96aea04c.jpg",
                     "iconGrayUrl": "ccbd4f2b6b2f11582867e781f58e3b9c4664e94c.jpg",
-                    "globalPct": 16.7
+                    "globalPct": 16.6
                 }
             ]
         },
@@ -4240,7 +4240,7 @@
                     "unlockedAt": "2026-12-13T07:57:47.000Z",
                     "iconUrl": "8d54a60fa7642a6f48eeccc39821bce1cfc0a55d.jpg",
                     "iconGrayUrl": "cc4fe12baec1205c2ca85cf72b34c1dae156ac4b.jpg",
-                    "globalPct": 22.4
+                    "globalPct": 22.3
                 },
                 {
                     "apiName": "37",
@@ -5916,22 +5916,40 @@
             "appId": 582160,
             "hasAchievements": true,
             "total": 67,
-            "unlocked": 0,
+            "unlocked": 3,
             "gameName": "Assassin's Creed Origins",
-            "playtimeForever": 40,
-            "lastPlayedTs": "2026-12-25T14:05:32.000Z",
+            "playtimeForever": 280,
+            "lastPlayedTs": "2026-12-26T11:21:52.000Z",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/582160/dff3a53f93d39f1e0432ec4f22d31c12aeefa36f.jpg",
-            "lastUnlockedAt": null,
-            "lastUnlockName": null,
+            "lastUnlockedAt": "2026-12-26T10:27:51.000Z",
+            "lastUnlockName": "The Festival",
             "preview": [
+                {
+                    "apiName": "025",
+                    "displayName": "The Festival",
+                    "unlocked": true,
+                    "unlockedAt": "2026-12-26T10:27:51.000Z",
+                    "iconUrl": "56cb65e0f969cfd590f3df78a85c96137669d924.jpg",
+                    "iconGrayUrl": "5ff2a5e303ffd4fecea0a1dc5280a819011be06e.jpg",
+                    "globalPct": 57.1
+                },
                 {
                     "apiName": "001",
                     "displayName": "First Steps",
-                    "unlocked": false,
-                    "unlockedAt": null,
+                    "unlocked": true,
+                    "unlockedAt": "2026-12-26T09:20:45.000Z",
                     "iconUrl": "d64bfc63b1a5960bb3b3038c211094d6c2e4f744.jpg",
                     "iconGrayUrl": "df2de7ac7cabcaff37f57090c84ac7be2a57ad2e.jpg",
                     "globalPct": 66.2
+                },
+                {
+                    "apiName": "029",
+                    "displayName": "Raider of the Lost Tomb",
+                    "unlocked": true,
+                    "unlockedAt": "2026-12-26T08:24:25.000Z",
+                    "iconUrl": "4ba29bc6000f680c5ed4135b23af383eba8b92bc.jpg",
+                    "iconGrayUrl": "5808545c2096d5870cd25db0d3943977edb71825.jpg",
+                    "globalPct": 63.7
                 },
                 {
                     "apiName": "002",
@@ -5959,24 +5977,6 @@
                     "iconUrl": "e0243b4bdaf95c4e2460f5666287626beafe5047.jpg",
                     "iconGrayUrl": "d15eb206f9b04569757adc3016a0c857c88f3487.jpg",
                     "globalPct": 44.9
-                },
-                {
-                    "apiName": "005",
-                    "displayName": "The Hyena",
-                    "unlocked": false,
-                    "unlockedAt": null,
-                    "iconUrl": "56de7a006ade1a4c795665fc6fab57fd066e9c43.jpg",
-                    "iconGrayUrl": "54e1f168b0704a33cf02f9f753a0e46ca5ae3a5e.jpg",
-                    "globalPct": 42.2
-                },
-                {
-                    "apiName": "006",
-                    "displayName": "The Crocodile",
-                    "unlocked": false,
-                    "unlockedAt": null,
-                    "iconUrl": "2a5ae9aa74fad48cbcddcb2d3f8394646e54717e.jpg",
-                    "iconGrayUrl": "ff087058fe1c04ca989604f6a16439bf4b6434ca.jpg",
-                    "globalPct": 34.7
                 }
             ]
         },
@@ -7155,7 +7155,7 @@
                     "unlockedAt": "2026-12-25T12:44:37.000Z",
                     "iconUrl": "0feb30fc964b66dc75b98a3b0afc2ce99732ba31.jpg",
                     "iconGrayUrl": "0feb30fc964b66dc75b98a3b0afc2ce99732ba31.jpg",
-                    "globalPct": 61.3
+                    "globalPct": 61.4
                 },
                 {
                     "apiName": "0019",
@@ -7182,7 +7182,7 @@
                     "unlockedAt": "2026-12-24T15:09:15.000Z",
                     "iconUrl": "35d8bbfa627cec312b02a3ef31c37ecf0a9edcd0.jpg",
                     "iconGrayUrl": "35d8bbfa627cec312b02a3ef31c37ecf0a9edcd0.jpg",
-                    "globalPct": 52.6
+                    "globalPct": 52.7
                 },
                 {
                     "apiName": "0044",
@@ -10818,6 +10818,8 @@
             "gameName": "Battlefield™ 6",
             "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807960/c12d12ce3c7d217398d3fcad77427bfc9d57c570/header.jpg",
             "coverUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807960/5efba891507f611d94ef6685cc2af7cd0640f55d/library_capsule_2x.jpg",
+            "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807960/d8214610a813ba032348e54f0fc59b91fadab0b9/capsule_616x353_alt_assets_29.jpg",
+            "logoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807960/8676c458d98b510064a2ff9dcdc5ce6d1ff11228/logo_2x.png",
             "playtimeForever": 8373,
             "lastPlayedTs": "2026-12-25T18:10:26.000Z",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2807960/3059e94fb89816fe1929a238ac2b55e8be348408.jpg",
@@ -10849,7 +10851,7 @@
                     "unlockedAt": "2026-08-21T13:09:00.000Z",
                     "iconUrl": "9b4fd8435a3cea37d6f347717f491c190b504622.jpg",
                     "iconGrayUrl": "9b4fd8435a3cea37d6f347717f491c190b504622.jpg",
-                    "globalPct": 28.6
+                    "globalPct": 28.5
                 },
                 {
                     "apiName": "ACHIEVEMENT11",
@@ -10867,7 +10869,7 @@
                     "unlockedAt": "2025-12-07T13:38:02.000Z",
                     "iconUrl": "4790f504ac2e243ae3e060bc4f3408de107105c5.jpg",
                     "iconGrayUrl": "4790f504ac2e243ae3e060bc4f3408de107105c5.jpg",
-                    "globalPct": 1.9
+                    "globalPct": 1.8
                 },
                 {
                     "apiName": "ACHIEVEMENT09",
@@ -10886,6 +10888,7 @@
             "total": 61,
             "unlocked": 39,
             "gameName": "FINAL FANTASY VII REBIRTH",
+            "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/c4e617a13d511a72b2787c91e0e08fbe57c99191/capsule_616x353.jpg",
             "playtimeForever": 3004,
             "lastPlayedTs": "2026-12-23T09:16:18.000Z",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2909400/3dacad0a047962a94501d9d028c095993c48ce8b.jpg",
@@ -11577,6 +11580,8 @@
             "gameName": "How to Fish",
             "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/45c4ddff4901e32c4b8b643e1b97d0d01898d299/header.jpg",
             "coverUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/280684ffc5f512083f4e81a551df2b9ae3ff71db/library_capsule_2x.jpg",
+            "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/c5ccd85d2910a21019adb2581011ac186741d030/capsule_616x353.jpg",
+            "logoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/d3f29363335d8e8b225989af361ac5ff1a3b8c76/logo_2x.png",
             "playtimeForever": 587,
             "lastPlayedTs": "2026-12-16T15:07:57.000Z",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4001890/5c598fcb05447d87a6c67b5b9224103d7d93c16d.jpg",
@@ -11590,7 +11595,7 @@
                     "unlockedAt": "2026-12-16T15:01:08.000Z",
                     "iconUrl": "82b360170155e88b25173c34c4540215c4d75b94.jpg",
                     "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
-                    "globalPct": 20.1
+                    "globalPct": 20
                 },
                 {
                     "apiName": "A16_AllCreatures",

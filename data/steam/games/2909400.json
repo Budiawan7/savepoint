@@ -36,7 +36,7 @@
             "iconUrl": "448bc9075d16198fa7f338fe6f623a90045f60ce.jpg",
             "iconGrayUrl": "46cbb3257c2b4e1980458667347625eb5a7c0948.jpg",
             "hidden": true,
-            "globalPct": 58.3
+            "globalPct": 58.4
         },
         {
             "apiName": "ACH_03",
@@ -80,7 +80,7 @@
             "iconUrl": "60e90ff3fc18dc743b76736dba2a8e6039ac1487.jpg",
             "iconGrayUrl": "46cbb3257c2b4e1980458667347625eb5a7c0948.jpg",
             "hidden": true,
-            "globalPct": 46.3
+            "globalPct": 46.4
         },
         {
             "apiName": "ACH_07",
@@ -234,7 +234,7 @@
             "iconUrl": "a3eb0393f8443c2c049fe6686a2da07f0dc55689.jpg",
             "iconGrayUrl": "46cbb3257c2b4e1980458667347625eb5a7c0948.jpg",
             "hidden": false,
-            "globalPct": 61.2
+            "globalPct": 61.3
         },
         {
             "apiName": "ACH_21",
@@ -267,7 +267,7 @@
             "iconUrl": "8e87029f35a4ce2cb12050e229b47a67c88fde65.jpg",
             "iconGrayUrl": "46cbb3257c2b4e1980458667347625eb5a7c0948.jpg",
             "hidden": false,
-            "globalPct": 58.1
+            "globalPct": 58.2
         },
         {
             "apiName": "ACH_24",
@@ -300,7 +300,7 @@
             "iconUrl": "f88a6b5a64d082a278de5c9787f474681346fb5a.jpg",
             "iconGrayUrl": "46cbb3257c2b4e1980458667347625eb5a7c0948.jpg",
             "hidden": false,
-            "globalPct": 54.6
+            "globalPct": 54.7
         },
         {
             "apiName": "ACH_27",
@@ -421,7 +421,7 @@
             "iconUrl": "6f794aae8100d8e3979e219089b4ffe77c4cac9d.jpg",
             "iconGrayUrl": "46cbb3257c2b4e1980458667347625eb5a7c0948.jpg",
             "hidden": true,
-            "globalPct": 23.2
+            "globalPct": 23.3
         },
         {
             "apiName": "ACH_38",
@@ -432,7 +432,7 @@
             "iconUrl": "be1395714f5faadd15baaecfd0ebae6331a805b1.jpg",
             "iconGrayUrl": "46cbb3257c2b4e1980458667347625eb5a7c0948.jpg",
             "hidden": true,
-            "globalPct": 21.5
+            "globalPct": 21.6
         },
         {
             "apiName": "ACH_39",
@@ -520,7 +520,7 @@
             "iconUrl": "1321159af7b6df1f19840220cc47aa923034c6a6.jpg",
             "iconGrayUrl": "46cbb3257c2b4e1980458667347625eb5a7c0948.jpg",
             "hidden": true,
-            "globalPct": 26
+            "globalPct": 26.1
         },
         {
             "apiName": "ACH_47",
@@ -677,6 +677,7 @@
             "globalPct": 3.1
         }
     ],
+    "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/c4e617a13d511a72b2787c91e0e08fbe57c99191/capsule_616x353.jpg",
     "playtimeForever": 3004,
     "lastPlayedTs": "2026-12-23T09:16:18.000Z",
     "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2909400/3dacad0a047962a94501d9d028c095993c48ce8b.jpg",

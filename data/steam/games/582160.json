@@ -2,13 +2,13 @@
     "appId": 582160,
     "hasAchievements": true,
     "total": 67,
-    "unlocked": 0,
+    "unlocked": 3,
     "gameName": "Assassin's Creed Origins",
     "achievements": [
         {
             "apiName": "001",
-            "unlocked": false,
-            "unlockedAt": null,
+            "unlocked": true,
+            "unlockedAt": "2026-12-26T09:20:45.000Z",
             "displayName": "First Steps",
             "description": "",
             "iconUrl": "d64bfc63b1a5960bb3b3038c211094d6c2e4f744.jpg",
@@ -271,8 +271,8 @@
         },
         {
             "apiName": "025",
-            "unlocked": false,
-            "unlockedAt": null,
+            "unlocked": true,
+            "unlockedAt": "2026-12-26T10:27:51.000Z",
             "displayName": "The Festival",
             "description": "",
             "iconUrl": "56cb65e0f969cfd590f3df78a85c96137669d924.jpg",
@@ -315,8 +315,8 @@
         },
         {
             "apiName": "029",
-            "unlocked": false,
-            "unlockedAt": null,
+            "unlocked": true,
+            "unlockedAt": "2026-12-26T08:24:25.000Z",
             "displayName": "Raider of the Lost Tomb",
             "description": "Complete a tomb.",
             "iconUrl": "4ba29bc6000f680c5ed4135b23af383eba8b92bc.jpg",
@@ -743,20 +743,38 @@
             "globalPct": 6.3
         }
     ],
-    "playtimeForever": 40,
-    "lastPlayedTs": "2026-12-25T14:05:32.000Z",
+    "playtimeForever": 280,
+    "lastPlayedTs": "2026-12-26T11:21:52.000Z",
     "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/582160/dff3a53f93d39f1e0432ec4f22d31c12aeefa36f.jpg",
-    "lastUnlockedAt": null,
-    "lastUnlockName": null,
+    "lastUnlockedAt": "2026-12-26T10:27:51.000Z",
+    "lastUnlockName": "The Festival",
     "preview": [
+        {
+            "apiName": "025",
+            "displayName": "The Festival",
+            "unlocked": true,
+            "unlockedAt": "2026-12-26T10:27:51.000Z",
+            "iconUrl": "56cb65e0f969cfd590f3df78a85c96137669d924.jpg",
+            "iconGrayUrl": "5ff2a5e303ffd4fecea0a1dc5280a819011be06e.jpg",
+            "globalPct": 57.1
+        },
         {
             "apiName": "001",
             "displayName": "First Steps",
-            "unlocked": false,
-            "unlockedAt": null,
+            "unlocked": true,
+            "unlockedAt": "2026-12-26T09:20:45.000Z",
             "iconUrl": "d64bfc63b1a5960bb3b3038c211094d6c2e4f744.jpg",
             "iconGrayUrl": "df2de7ac7cabcaff37f57090c84ac7be2a57ad2e.jpg",
             "globalPct": 66.2
+        },
+        {
+            "apiName": "029",
+            "displayName": "Raider of the Lost Tomb",
+            "unlocked": true,
+            "unlockedAt": "2026-12-26T08:24:25.000Z",
+            "iconUrl": "4ba29bc6000f680c5ed4135b23af383eba8b92bc.jpg",
+            "iconGrayUrl": "5808545c2096d5870cd25db0d3943977edb71825.jpg",
+            "globalPct": 63.7
         },
         {
             "apiName": "002",
@@ -784,24 +802,6 @@
             "iconUrl": "e0243b4bdaf95c4e2460f5666287626beafe5047.jpg",
             "iconGrayUrl": "d15eb206f9b04569757adc3016a0c857c88f3487.jpg",
             "globalPct": 44.9
-        },
-        {
-            "apiName": "005",
-            "displayName": "The Hyena",
-            "unlocked": false,
-            "unlockedAt": null,
-            "iconUrl": "56de7a006ade1a4c795665fc6fab57fd066e9c43.jpg",
-            "iconGrayUrl": "54e1f168b0704a33cf02f9f753a0e46ca5ae3a5e.jpg",
-            "globalPct": 42.2
-        },
-        {
-            "apiName": "006",
-            "displayName": "The Crocodile",
-            "unlocked": false,
-            "unlockedAt": null,
-            "iconUrl": "2a5ae9aa74fad48cbcddcb2d3f8394646e54717e.jpg",
-            "iconGrayUrl": "ff087058fe1c04ca989604f6a16439bf4b6434ca.jpg",
-            "globalPct": 34.7
         }
     ]
 }
