@@ -1,0 +1,26 @@
+{
+    "metadata": {
+        "generatedAt": "2027-01-01T22:42:19Z",
+        "year": 2027
+    },
+    "games": {
+        "924970": {
+            "name": "Back 4 Blood",
+            "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/924970/4a2e853e7098bb0ebe637107e8180084a3117184.jpg"
+        }
+    },
+    "sessions": [
+        {
+            "start": "2027-01-01T06:41:05Z",
+            "end": "2027-01-01T07:41:05Z",
+            "gameId": 924970,
+            "minutes": 60
+        },
+        {
+            "start": "2027-01-01T11:56:43Z",
+            "end": "2027-01-01T20:09:44Z",
+            "gameId": 924970,
+            "minutes": 493
+        }
+    ]
+}
