@@ -25,7 +25,7 @@
             "iconUrl": "2a5c84271214a05435ea1c7a60bacc1cbbc5fa5a.jpg",
             "iconGrayUrl": "07bdd379cb15b8732e156a38b1207bc72c6e9212.jpg",
             "hidden": false,
-            "globalPct": 55
+            "globalPct": 55.1
         },
         {
             "apiName": "2",
@@ -47,7 +47,7 @@
             "iconUrl": "f96dbf78eebf05e027d1ca2fb25296a7db8f2036.jpg",
             "iconGrayUrl": "836d9237fd8fea1556e1697a6186a50c5be26d02.jpg",
             "hidden": false,
-            "globalPct": 32.2
+            "globalPct": 32.3
         },
         {
             "apiName": "4",
@@ -80,7 +80,7 @@
             "iconUrl": "73b81a2c4c59bfdf3d87bab03cb2932b4953fe18.jpg",
             "iconGrayUrl": "e6a1ebbf79099f54f0abd7f36f45c639e7a70238.jpg",
             "hidden": false,
-            "globalPct": 40
+            "globalPct": 40.1
         },
         {
             "apiName": "7",
@@ -135,7 +135,7 @@
             "iconUrl": "e594c58534bf0d583e853db55bbef754c6ce80d4.jpg",
             "iconGrayUrl": "c7d3735930b02f361f1392fb036bd5bc6c54deca.jpg",
             "hidden": false,
-            "globalPct": 16.2
+            "globalPct": 16.3
         },
         {
             "apiName": "15",
@@ -179,7 +179,7 @@
             "iconUrl": "67f2c064873468b80c57218f0992c15f7d2fe83e.jpg",
             "iconGrayUrl": "7c1023f2d0451e46774d3fe48061add05595739c.jpg",
             "hidden": false,
-            "globalPct": 42.3
+            "globalPct": 42.4
         },
         {
             "apiName": "19",
@@ -245,7 +245,7 @@
             "iconUrl": "2400541f7661159b571cf767db7af4bd1125341a.jpg",
             "iconGrayUrl": "f7dadfcf2c688a119d43243db3e2dfa21dd28b76.jpg",
             "hidden": false,
-            "globalPct": 42.5
+            "globalPct": 42.6
         },
         {
             "apiName": "26",
@@ -278,7 +278,7 @@
             "iconUrl": "2c8433424f9e87d55b64b1ddbdcef1ea75d36d4c.jpg",
             "iconGrayUrl": "199dcfdec8d8225fec5b81a1427449ed340ee7e0.jpg",
             "hidden": false,
-            "globalPct": 43.9
+            "globalPct": 44
         },
         {
             "apiName": "29",
@@ -322,7 +322,7 @@
             "iconUrl": "204eb62019fa81c54d4dafa83c05c8e16fe7fde1.jpg",
             "iconGrayUrl": "b56991cd861dca1a1258e95fe2f6d64d09f07406.jpg",
             "hidden": false,
-            "globalPct": 33
+            "globalPct": 33.1
         },
         {
             "apiName": "34",
@@ -421,7 +421,7 @@
             "iconUrl": "1ec2b88c7f5e482edfc962a649360b40c38a4401.jpg",
             "iconGrayUrl": "0633bdab9800ec8f3458167f9da582bc708ff4f0.jpg",
             "hidden": false,
-            "globalPct": 40.5
+            "globalPct": 40.6
         },
         {
             "apiName": "Achievement_MasterOfTheFiveWays",
@@ -432,7 +432,7 @@
             "iconUrl": "2e8c31c242d2da8d4e0938696c7f65ea7a5af934.jpg",
             "iconGrayUrl": "231ecc847d7f0c44aaeae1b1b61d37eaf828e5b9.jpg",
             "hidden": false,
-            "globalPct": 18
+            "globalPct": 18.1
         },
         {
             "apiName": "Achievement_KeeperOfTheMysticRings",
@@ -520,7 +520,7 @@
             "iconUrl": "324468db74bf9d9c6eb566ea8575e9717cc56cf8.jpg",
             "iconGrayUrl": "922119740c6eea944a13b0ba1a0f07cea866bebf.jpg",
             "hidden": false,
-            "globalPct": 8.6
+            "globalPct": 8.5
         },
         {
             "apiName": "44",
@@ -603,7 +603,7 @@
             "unlockedAt": "2021-07-21T14:49:22.000Z",
             "iconUrl": "f96dbf78eebf05e027d1ca2fb25296a7db8f2036.jpg",
             "iconGrayUrl": "836d9237fd8fea1556e1697a6186a50c5be26d02.jpg",
-            "globalPct": 32.2
+            "globalPct": 32.3
         }
     ]
 }

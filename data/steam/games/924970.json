@@ -113,7 +113,7 @@
             "iconUrl": "c0f304644837a56b908f993d763ea951079eb3bc.jpg",
             "iconGrayUrl": "a7004376a9a2cb76611197a93fd44fbfb98e10dc.jpg",
             "hidden": false,
-            "globalPct": 41.9
+            "globalPct": 42
         },
         {
             "apiName": "Achievement_Campaign_010",
@@ -333,7 +333,7 @@
             "iconUrl": "3c1433827ad0a92398d459bbd0a34a7e9b03fcad.jpg",
             "iconGrayUrl": "781c0ffa37f87c7f28ea1b215777ef7d733e4fb4.jpg",
             "hidden": false,
-            "globalPct": 41.5
+            "globalPct": 41.6
         },
         {
             "apiName": "Achievement_GrabBag_006",
@@ -641,7 +641,7 @@
             "iconUrl": "86ce8baa7ba310524ae7d547d1ae5973b963ef12.jpg",
             "iconGrayUrl": "05c70f357aa4ab57411776e56a55901764b66cc6.jpg",
             "hidden": false,
-            "globalPct": 42.5
+            "globalPct": 42.4
         },
         {
             "apiName": "Achievement_DLC1_004",
@@ -1029,8 +1029,8 @@
             "globalPct": 2.4
         }
     ],
-    "playtimeForever": 1823,
-    "lastPlayedTs": "2027-01-01T20:09:44.000Z",
+    "playtimeForever": 1913,
+    "lastPlayedTs": "2027-01-02T10:57:34.000Z",
     "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/924970/4a2e853e7098bb0ebe637107e8180084a3117184.jpg",
     "lastUnlockedAt": "2027-01-01T19:51:24.000Z",
     "lastUnlockName": "Jar Jar Bonks",

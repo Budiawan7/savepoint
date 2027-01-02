@@ -4276,7 +4276,7 @@
                     "unlockedAt": "2021-07-21T14:49:22.000Z",
                     "iconUrl": "f96dbf78eebf05e027d1ca2fb25296a7db8f2036.jpg",
                     "iconGrayUrl": "836d9237fd8fea1556e1697a6186a50c5be26d02.jpg",
-                    "globalPct": 32.2
+                    "globalPct": 32.3
                 }
             ]
         },
@@ -7155,7 +7155,7 @@
                     "unlockedAt": "2026-12-25T12:44:37.000Z",
                     "iconUrl": "0feb30fc964b66dc75b98a3b0afc2ce99732ba31.jpg",
                     "iconGrayUrl": "0feb30fc964b66dc75b98a3b0afc2ce99732ba31.jpg",
-                    "globalPct": 61.2
+                    "globalPct": 61.1
                 },
                 {
                     "apiName": "0019",
@@ -7164,7 +7164,7 @@
                     "unlockedAt": "2026-12-25T11:55:04.000Z",
                     "iconUrl": "01083170e4d7463af0844dbca5da65fdb18e17b3.jpg",
                     "iconGrayUrl": "01083170e4d7463af0844dbca5da65fdb18e17b3.jpg",
-                    "globalPct": 62.2
+                    "globalPct": 62.1
                 },
                 {
                     "apiName": "0018",
@@ -7173,7 +7173,7 @@
                     "unlockedAt": "2026-12-24T16:00:18.000Z",
                     "iconUrl": "77628979d0563aae00b018d9d229ca95c5459770.jpg",
                     "iconGrayUrl": "77628979d0563aae00b018d9d229ca95c5459770.jpg",
-                    "globalPct": 64.4
+                    "globalPct": 64.3
                 },
                 {
                     "apiName": "0033",
@@ -7182,7 +7182,7 @@
                     "unlockedAt": "2026-12-24T15:09:15.000Z",
                     "iconUrl": "35d8bbfa627cec312b02a3ef31c37ecf0a9edcd0.jpg",
                     "iconGrayUrl": "35d8bbfa627cec312b02a3ef31c37ecf0a9edcd0.jpg",
-                    "globalPct": 52.5
+                    "globalPct": 52.4
                 },
                 {
                     "apiName": "0044",
@@ -7191,7 +7191,7 @@
                     "unlockedAt": "2026-12-24T14:38:26.000Z",
                     "iconUrl": "bec26c69584bf208ddc3f75bf491a4dfa29bccec.jpg",
                     "iconGrayUrl": "bec26c69584bf208ddc3f75bf491a4dfa29bccec.jpg",
-                    "globalPct": 59.7
+                    "globalPct": 59.6
                 },
                 {
                     "apiName": "0017",
@@ -7200,7 +7200,7 @@
                     "unlockedAt": "2026-12-24T14:04:52.000Z",
                     "iconUrl": "5faa2e5877dbd364e3cb0f005bdd2dba5e04c911.jpg",
                     "iconGrayUrl": "5faa2e5877dbd364e3cb0f005bdd2dba5e04c911.jpg",
-                    "globalPct": 66.3
+                    "globalPct": 66.2
                 }
             ]
         },
@@ -7482,8 +7482,8 @@
             "total": 93,
             "unlocked": 48,
             "gameName": "Back 4 Blood",
-            "playtimeForever": 1823,
-            "lastPlayedTs": "2027-01-01T20:09:44.000Z",
+            "playtimeForever": 1913,
+            "lastPlayedTs": "2027-01-02T10:57:34.000Z",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/924970/4a2e853e7098bb0ebe637107e8180084a3117184.jpg",
             "lastUnlockedAt": "2027-01-01T19:51:24.000Z",
             "lastUnlockName": "Jar Jar Bonks",
@@ -8465,7 +8465,7 @@
                     "unlockedAt": "2026-12-30T12:32:17.000Z",
                     "iconUrl": "5142dab8b3987cb588cb044868793a3a48595d17.jpg",
                     "iconGrayUrl": "33a3953f59a5c5994d2643f33650e82d327e5038.jpg",
-                    "globalPct": 37.7
+                    "globalPct": 37.8
                 },
                 {
                     "apiName": "Achievement_GOSCC_26",
@@ -8483,7 +8483,7 @@
                     "unlockedAt": "2026-12-29T12:29:51.000Z",
                     "iconUrl": "58e163d029e2ca509925984dc4aa043cb11071d6.jpg",
                     "iconGrayUrl": "421a77c93086e6f06da1db1ffecf3c7a7d27a9c3.jpg",
-                    "globalPct": 48.2
+                    "globalPct": 48.3
                 },
                 {
                     "apiName": "Achievement_GOSCC_19",
@@ -8492,7 +8492,7 @@
                     "unlockedAt": "2026-12-29T12:27:21.000Z",
                     "iconUrl": "0ea3b34353c5a3a09ea579f7a73ebe922d3b0502.jpg",
                     "iconGrayUrl": "c2def905a9935b3cd5e8802fd5cd61aec5781792.jpg",
-                    "globalPct": 38.5
+                    "globalPct": 38.6
                 }
             ]
         },
@@ -11098,8 +11098,8 @@
             "unlocked": 30,
             "gameName": "Crimson Desert Enhanced",
             "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/c0f0866161be038cc6607824505b0cb51cd12cf0/capsule_616x353.jpg",
-            "playtimeForever": 14741,
-            "lastPlayedTs": "2026-11-19T21:14:41.000Z",
+            "playtimeForever": 14776,
+            "lastPlayedTs": "2027-01-02T09:11:24.000Z",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3321460/f260267377759a5fea6b651817c9a413c6b562b0.jpg",
             "lastUnlockedAt": "2026-11-14T13:11:27.000Z",
             "lastUnlockName": "Lord of Honor",
@@ -11147,7 +11147,7 @@
                     "unlockedAt": "2026-11-10T18:55:37.000Z",
                     "iconUrl": "7dfe8c02c6cb6015df9e46c384cfe998ca9d2ae7.jpg",
                     "iconGrayUrl": "cc9e1c7497433ec1b5b05626f416b00ecdf982a6.jpg",
-                    "globalPct": 0.7
+                    "globalPct": 0.8
                 },
                 {
                     "apiName": "GreatWeaponMaster",
@@ -11621,7 +11621,7 @@
                     "unlockedAt": "2026-12-16T15:01:08.000Z",
                     "iconUrl": "82b360170155e88b25173c34c4540215c4d75b94.jpg",
                     "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
-                    "globalPct": 20
+                    "globalPct": 19.9
                 },
                 {
                     "apiName": "A16_AllCreatures",
@@ -11648,7 +11648,7 @@
                     "unlockedAt": "2026-12-16T12:59:54.000Z",
                     "iconUrl": "8b8ec5975c1db36b9ee8faffb8497e07e59fa22b.jpg",
                     "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
-                    "globalPct": 46.8
+                    "globalPct": 46.7
                 },
                 {
                     "apiName": "A22_SeagullDynamite",

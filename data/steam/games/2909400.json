@@ -25,7 +25,7 @@
             "iconUrl": "194429c6b2962fb80a97a6eb326559333c15ec43.jpg",
             "iconGrayUrl": "46cbb3257c2b4e1980458667347625eb5a7c0948.jpg",
             "hidden": true,
-            "globalPct": 72.7
+            "globalPct": 72.8
         },
         {
             "apiName": "ACH_02",
@@ -36,7 +36,7 @@
             "iconUrl": "448bc9075d16198fa7f338fe6f623a90045f60ce.jpg",
             "iconGrayUrl": "46cbb3257c2b4e1980458667347625eb5a7c0948.jpg",
             "hidden": true,
-            "globalPct": 58
+            "globalPct": 58.1
         },
         {
             "apiName": "ACH_03",
@@ -234,7 +234,7 @@
             "iconUrl": "a3eb0393f8443c2c049fe6686a2da07f0dc55689.jpg",
             "iconGrayUrl": "46cbb3257c2b4e1980458667347625eb5a7c0948.jpg",
             "hidden": false,
-            "globalPct": 60.9
+            "globalPct": 61
         },
         {
             "apiName": "ACH_21",
@@ -245,7 +245,7 @@
             "iconUrl": "bfabadd23c1eed1164d7de1a7941926c6b325eb2.jpg",
             "iconGrayUrl": "46cbb3257c2b4e1980458667347625eb5a7c0948.jpg",
             "hidden": false,
-            "globalPct": 73.1
+            "globalPct": 73.2
         },
         {
             "apiName": "ACH_22",
@@ -344,7 +344,7 @@
             "iconUrl": "5b621bffd2444242026053e6dee836ee685ae64e.jpg",
             "iconGrayUrl": "46cbb3257c2b4e1980458667347625eb5a7c0948.jpg",
             "hidden": false,
-            "globalPct": 48.8
+            "globalPct": 48.9
         },
         {
             "apiName": "ACH_31",

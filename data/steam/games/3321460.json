@@ -25,7 +25,7 @@
             "iconUrl": "2df91d42db90145457a0561585d88108054d66f7.jpg",
             "iconGrayUrl": "93d03a8d684ee0a2aa55cae660b209da11418a78.jpg",
             "hidden": false,
-            "globalPct": 58.1
+            "globalPct": 58
         },
         {
             "apiName": "MazeHunter",
@@ -168,7 +168,7 @@
             "iconUrl": "7dfe8c02c6cb6015df9e46c384cfe998ca9d2ae7.jpg",
             "iconGrayUrl": "cc9e1c7497433ec1b5b05626f416b00ecdf982a6.jpg",
             "hidden": false,
-            "globalPct": 0.7
+            "globalPct": 0.8
         },
         {
             "apiName": "BrilliantTactician",
@@ -289,7 +289,7 @@
             "iconUrl": "0ddc1f406a0e400e644f53befb2df3800e2bc0a8.jpg",
             "iconGrayUrl": "19cb19efacdaf5ccae44c298ddbd6d075307be70.jpg",
             "hidden": false,
-            "globalPct": 0.7
+            "globalPct": 0.8
         },
         {
             "apiName": "GameConqueror",
@@ -458,8 +458,8 @@
         }
     ],
     "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/c0f0866161be038cc6607824505b0cb51cd12cf0/capsule_616x353.jpg",
-    "playtimeForever": 14741,
-    "lastPlayedTs": "2026-11-19T21:14:41.000Z",
+    "playtimeForever": 14776,
+    "lastPlayedTs": "2027-01-02T09:11:24.000Z",
     "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3321460/f260267377759a5fea6b651817c9a413c6b562b0.jpg",
     "lastUnlockedAt": "2026-11-14T13:11:27.000Z",
     "lastUnlockName": "Lord of Honor",
@@ -507,7 +507,7 @@
             "unlockedAt": "2026-11-10T18:55:37.000Z",
             "iconUrl": "7dfe8c02c6cb6015df9e46c384cfe998ca9d2ae7.jpg",
             "iconGrayUrl": "cc9e1c7497433ec1b5b05626f416b00ecdf982a6.jpg",
-            "globalPct": 0.7
+            "globalPct": 0.8
         },
         {
             "apiName": "GreatWeaponMaster",

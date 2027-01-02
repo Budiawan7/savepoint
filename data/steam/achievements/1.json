@@ -118,7 +118,7 @@
             "description": "Complete Plan B.",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/924970/c0f304644837a56b908f993d763ea951079eb3bc.jpg",
             "unlockedAt": "2027-01-01T10:57:37.000Z",
-            "globalPct": 41.9
+            "globalPct": 42
         },
         {
             "appId": 924970,
@@ -298,7 +298,7 @@
             "description": "Defeat an enemy by colliding them with another enemy",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1172380/5142dab8b3987cb588cb044868793a3a48595d17.jpg",
             "unlockedAt": "2026-12-30T12:32:17.000Z",
-            "globalPct": 37.7
+            "globalPct": 37.8
         },
         {
             "appId": 1172380,
@@ -338,7 +338,7 @@
             "description": "",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1172380/58e163d029e2ca509925984dc4aa043cb11071d6.jpg",
             "unlockedAt": "2026-12-29T12:29:51.000Z",
-            "globalPct": 48.2
+            "globalPct": 48.3
         },
         {
             "appId": 1172380,
@@ -348,7 +348,7 @@
             "description": "Parry 100 enemies",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1172380/0ea3b34353c5a3a09ea579f7a73ebe922d3b0502.jpg",
             "unlockedAt": "2026-12-29T12:27:21.000Z",
-            "globalPct": 38.5
+            "globalPct": 38.6
         },
         {
             "appId": 1172380,
@@ -368,7 +368,7 @@
             "description": "Drop some ammo for a teammate.",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/924970/3c1433827ad0a92398d459bbd0a34a7e9b03fcad.jpg",
             "unlockedAt": "2026-12-28T16:45:00.000Z",
-            "globalPct": 41.5
+            "globalPct": 41.6
         },
         {
             "appId": 924970,
@@ -458,7 +458,7 @@
             "description": "",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/881020/0feb30fc964b66dc75b98a3b0afc2ce99732ba31.jpg",
             "unlockedAt": "2026-12-25T12:44:37.000Z",
-            "globalPct": 61.2
+            "globalPct": 61.1
         },
         {
             "appId": 881020,
@@ -468,7 +468,7 @@
             "description": "",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/881020/01083170e4d7463af0844dbca5da65fdb18e17b3.jpg",
             "unlockedAt": "2026-12-25T11:55:04.000Z",
-            "globalPct": 62.2
+            "globalPct": 62.1
         },
         {
             "appId": 881020,
@@ -478,7 +478,7 @@
             "description": "",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/881020/77628979d0563aae00b018d9d229ca95c5459770.jpg",
             "unlockedAt": "2026-12-24T16:00:18.000Z",
-            "globalPct": 64.4
+            "globalPct": 64.3
         },
         {
             "appId": 881020,
@@ -488,7 +488,7 @@
             "description": "Revive allies 5 times",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/881020/35d8bbfa627cec312b02a3ef31c37ecf0a9edcd0.jpg",
             "unlockedAt": "2026-12-24T15:09:15.000Z",
-            "globalPct": 52.5
+            "globalPct": 52.4
         },
         {
             "appId": 881020,
@@ -498,7 +498,7 @@
             "description": "Find 30 archive entries",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/881020/bec26c69584bf208ddc3f75bf491a4dfa29bccec.jpg",
             "unlockedAt": "2026-12-24T14:38:26.000Z",
-            "globalPct": 59.7
+            "globalPct": 59.6
         },
         {
             "appId": 881020,
@@ -508,7 +508,7 @@
             "description": "",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/881020/5faa2e5877dbd364e3cb0f005bdd2dba5e04c911.jpg",
             "unlockedAt": "2026-12-24T14:04:52.000Z",
-            "globalPct": 66.3
+            "globalPct": 66.2
         },
         {
             "appId": 881020,
@@ -538,7 +538,7 @@
             "description": "Use 50 potions",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/881020/858b5891d46eac74084105d60ab041b9e830deae.jpg",
             "unlockedAt": "2026-12-24T11:10:08.000Z",
-            "globalPct": 58.8
+            "globalPct": 58.7
         },
         {
             "appId": 881020,
@@ -548,7 +548,7 @@
             "description": "Sell 10 sigils",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/881020/aec784cf2119b5d4486cd4927a88dfc9a6071d97.jpg",
             "unlockedAt": "2026-12-24T10:38:29.000Z",
-            "globalPct": 30.4
+            "globalPct": 30.3
         },
         {
             "appId": 881020,
@@ -558,7 +558,7 @@
             "description": "Achieve an S++ quest evaluation for the first time",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/881020/d79f4175ecb36edee165b19e3d0880e6ec6a2e8b.jpg",
             "unlockedAt": "2026-12-24T08:14:50.000Z",
-            "globalPct": 68.8
+            "globalPct": 68.7
         },
         {
             "appId": 881020,
@@ -568,7 +568,7 @@
             "description": "Get some practice in with Sir Barrold",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/881020/443a308a0eb7f0c0d054b15109ebf8cb9d27471a.jpg",
             "unlockedAt": "2026-12-24T07:58:30.000Z",
-            "globalPct": 74.3
+            "globalPct": 74.2
         },
         {
             "appId": 881020,
@@ -578,7 +578,7 @@
             "description": "Unlock a new character",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/881020/55c6d423b5e267dd47466152d6c550f5564dc931.jpg",
             "unlockedAt": "2026-12-24T07:58:21.000Z",
-            "globalPct": 77.8
+            "globalPct": 77.7
         },
         {
             "appId": 881020,
@@ -608,7 +608,7 @@
             "description": "",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/881020/8c65cbec839dcd2e2a58adcfa4aa727a30043f02.jpg",
             "unlockedAt": "2026-12-23T17:30:16.000Z",
-            "globalPct": 76.8
+            "globalPct": 76.7
         },
         {
             "appId": 881020,
@@ -618,7 +618,7 @@
             "description": "Put foes into Break 5 times in battles (excluding certain battles)",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/881020/107d2ab0a2296f4a7e3f4122a655a2586c0555a3.jpg",
             "unlockedAt": "2026-12-23T17:25:25.000Z",
-            "globalPct": 78.8
+            "globalPct": 78.7
         },
         {
             "appId": 881020,
@@ -628,7 +628,7 @@
             "description": "Unleash Skybound Arts 10 times in battles (excluding certain battles)",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/881020/7be4392494337278bc47c0e1eacb5c487c968677.jpg",
             "unlockedAt": "2026-12-23T17:22:37.000Z",
-            "globalPct": 75.5
+            "globalPct": 75.4
         },
         {
             "appId": 881020,
@@ -648,7 +648,7 @@
             "description": "Uncap a weapon at the blacksmith",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/881020/8c3466bf4788ba8ea9d409611a071d64a3407a92.jpg",
             "unlockedAt": "2026-12-23T11:22:36.000Z",
-            "globalPct": 77.8
+            "globalPct": 77.7
         },
         {
             "appId": 881020,
@@ -658,7 +658,7 @@
             "description": "",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/881020/4e8855450c5b233b0e6ec0cbf3478e036cc8a685.jpg",
             "unlockedAt": "2026-12-23T11:06:48.000Z",
-            "globalPct": 80.2
+            "globalPct": 80.1
         },
         {
             "appId": 881020,
@@ -678,7 +678,7 @@
             "description": "Use debuffing skills to inflict status ailments on foes 20 times in battle",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/881020/8f9e85fec5d394d9ca2b414a4b3e9fc03c3bfcae.jpg",
             "unlockedAt": "2026-12-23T10:19:03.000Z",
-            "globalPct": 77.9
+            "globalPct": 77.8
         },
         {
             "appId": 881020,
@@ -698,7 +698,7 @@
             "description": "Trigger a full burst in battle (excluding certain battles)",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/881020/89a3ce7047354b455bf82cdecb1163e40096290f.jpg",
             "unlockedAt": "2026-12-23T10:11:52.000Z",
-            "globalPct": 83.6
+            "globalPct": 83.5
         },
         {
             "appId": 881020,
@@ -708,7 +708,7 @@
             "description": "",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/881020/7bcdfdde9fe5be85d82dcd6021b09fa20839dfaa.jpg",
             "unlockedAt": "2026-12-23T09:45:24.000Z",
-            "globalPct": 85
+            "globalPct": 84.9
         },
         {
             "appId": 881020,
@@ -718,7 +718,7 @@
             "description": "Complete a fate episode prologue for the first time",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/881020/698475407fe0bfcb51fb15e1ec47538e48abfbc5.jpg",
             "unlockedAt": "2026-12-23T09:30:43.000Z",
-            "globalPct": 68.2
+            "globalPct": 68.1
         },
         {
             "appId": 881020,
@@ -728,7 +728,7 @@
             "description": "Unlock a character action node from Masteries for the first time",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/881020/b7962b7b7bd25ddfe3fc68681a004f73e7aa3051.jpg",
             "unlockedAt": "2026-12-22T20:49:48.000Z",
-            "globalPct": 85.2
+            "globalPct": 85.1
         },
         {
             "appId": 881020,
@@ -738,7 +738,7 @@
             "description": "Complete a side quest for the first time",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/881020/e538de5b1c99b26da10a62d77f1f7003630e129e.jpg",
             "unlockedAt": "2026-12-22T20:40:01.000Z",
-            "globalPct": 79
+            "globalPct": 78.9
         },
         {
             "appId": 881020,
@@ -928,7 +928,7 @@
             "description": "",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/30261b53fe843fcf573d81c540cf4a520733da7a.jpg",
             "unlockedAt": "2026-12-19T09:43:13.000Z",
-            "globalPct": 25.2
+            "globalPct": 25.1
         },
         {
             "appId": 409710,
@@ -1108,7 +1108,7 @@
             "description": "Take at least one Research Photo of a Splicer.",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/113392897e54b27914ac0bc86cf00300b13261a9.jpg",
             "unlockedAt": "2026-12-17T15:16:36.000Z",
-            "globalPct": 45.3
+            "globalPct": 45.2
         },
         {
             "appId": 409710,
@@ -1138,7 +1138,7 @@
             "description": "Successfully hack a safe.",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/7336db17a87b9ce87a6d3578e742ae360996a41a.jpg",
             "unlockedAt": "2026-12-17T14:28:01.000Z",
-            "globalPct": 58.3
+            "globalPct": 58.2
         },
         {
             "appId": 409710,
@@ -1148,7 +1148,7 @@
             "description": "Successfully hack a vending machine.",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/3f8e539215223a3e6062d00eca9b143740855bda.jpg",
             "unlockedAt": "2026-12-17T14:09:45.000Z",
-            "globalPct": 62
+            "globalPct": 61.9
         },
         {
             "appId": 409710,
@@ -1168,7 +1168,7 @@
             "description": "Successfully hack a security bot.",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/409710/79d4d974569025a64a57ac5ad8f60f2ab028a63a.jpg",
             "unlockedAt": "2026-12-17T13:56:58.000Z",
-            "globalPct": 74.1
+            "globalPct": 74
         },
         {
             "appId": 409710,
@@ -1198,7 +1198,7 @@
             "description": "Sell something worth 100,000 or more",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4001890/82b360170155e88b25173c34c4540215c4d75b94.jpg",
             "unlockedAt": "2026-12-16T15:01:08.000Z",
-            "globalPct": 20
+            "globalPct": 19.9
         },
         {
             "appId": 4001890,
@@ -1228,7 +1228,7 @@
             "description": "Help the military defeat the big creature they located",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4001890/8b8ec5975c1db36b9ee8faffb8497e07e59fa22b.jpg",
             "unlockedAt": "2026-12-16T12:59:54.000Z",
-            "globalPct": 46.8
+            "globalPct": 46.7
         },
         {
             "appId": 4001890,
@@ -1318,7 +1318,7 @@
             "description": "Bet on green and win at roulette",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4001890/0ec14d7ad488508265fb44fe7325aba8f41284a2.jpg",
             "unlockedAt": "2026-12-12T13:15:15.000Z",
-            "globalPct": 39.4
+            "globalPct": 39.3
         },
         {
             "appId": 4001890,
@@ -1348,7 +1348,7 @@
             "description": "Kill a creature with an arrow",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4001890/57d3cc31607d6c7532174c784e5be3ee7c51687b.jpg",
             "unlockedAt": "2026-12-12T12:43:57.000Z",
-            "globalPct": 9.9
+            "globalPct": 10
         },
         {
             "appId": 4001890,
@@ -1358,7 +1358,7 @@
             "description": "Help the tourist swim on his vacation",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4001890/97f20b60e492d66ed5658a8b38a27aef46a6bb91.jpg",
             "unlockedAt": "2026-12-12T12:32:38.000Z",
-            "globalPct": 70.3
+            "globalPct": 70.2
         },
         {
             "appId": 4001890,
@@ -1378,7 +1378,7 @@
             "description": "Find money in a bottle",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4001890/05b417a939ac2c4e6ddcece2a3e694b59b4e7a45.jpg",
             "unlockedAt": "2026-12-12T12:15:06.000Z",
-            "globalPct": 21.3
+            "globalPct": 21.5
         },
         {
             "appId": 4001890,
@@ -1418,7 +1418,7 @@
             "description": "Start the grill",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4001890/1522c6c670294903e081b891472540313e050587.jpg",
             "unlockedAt": "2026-12-11T15:20:04.000Z",
-            "globalPct": 78.9
+            "globalPct": 78.8
         },
         {
             "appId": 4001890,
@@ -1438,7 +1438,7 @@
             "description": "Catch dinner for the lady in the forest",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4001890/dac3b88201a5d24704692af43b62f29a4a639843.jpg",
             "unlockedAt": "2026-12-11T13:46:28.000Z",
-            "globalPct": 80.7
+            "globalPct": 80.6
         },
         {
             "appId": 4001890,
@@ -1458,7 +1458,7 @@
             "description": "Upgrade the engine on the boat",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4001890/f4237c00b430233fd4cdbca4350dc37a07fc82ba.jpg",
             "unlockedAt": "2026-12-11T13:31:44.000Z",
-            "globalPct": 85
+            "globalPct": 84.9
         },
         {
             "appId": 4001890,
@@ -1478,7 +1478,7 @@
             "description": "Earn your first euro",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4001890/ec4cf0382f82ce1b2a603c436c6e388316bd02ce.jpg",
             "unlockedAt": "2026-12-11T12:59:56.000Z",
-            "globalPct": 25.5
+            "globalPct": 25.8
         },
         {
             "appId": 4001890,
@@ -1488,7 +1488,7 @@
             "description": "Find and kill the culprit, and bring it to the lighthouse keeper",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4001890/fe3f2fff4b264155ff6433c2cbdeef6462454979.jpg",
             "unlockedAt": "2026-12-11T12:50:43.000Z",
-            "globalPct": 91.6
+            "globalPct": 91.5
         },
         {
             "appId": 4001890,
@@ -1608,7 +1608,7 @@
             "description": "Defeat a summon in battle and obtain its materia.",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2909400/5b621bffd2444242026053e6dee836ee685ae64e.jpg",
             "unlockedAt": "2026-12-07T05:27:19.000Z",
-            "globalPct": 48.8
+            "globalPct": 48.9
         },
         {
             "appId": 2807960,
@@ -1668,7 +1668,7 @@
             "description": "",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2909400/448bc9075d16198fa7f338fe6f623a90045f60ce.jpg",
             "unlockedAt": "2026-12-03T05:50:45.000Z",
-            "globalPct": 58
+            "globalPct": 58.1
         },
         {
             "appId": 2909400,
@@ -1758,7 +1758,7 @@
             "description": "Use a synergy skill.",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2909400/bfabadd23c1eed1164d7de1a7941926c6b325eb2.jpg",
             "unlockedAt": "2026-12-02T01:12:09.000Z",
-            "globalPct": 73.1
+            "globalPct": 73.2
         },
         {
             "appId": 2909400,
@@ -1778,7 +1778,7 @@
             "description": "Invoke a summon.",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2909400/a3eb0393f8443c2c049fe6686a2da07f0dc55689.jpg",
             "unlockedAt": "2026-12-02T00:27:51.000Z",
-            "globalPct": 60.9
+            "globalPct": 61
         },
         {
             "appId": 2909400,
@@ -1808,7 +1808,7 @@
             "description": "",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2909400/194429c6b2962fb80a97a6eb326559333c15ec43.jpg",
             "unlockedAt": "2026-12-01T01:22:20.000Z",
-            "globalPct": 72.7
+            "globalPct": 72.8
         },
         {
             "appId": 3017860,
@@ -2848,7 +2848,7 @@
             "description": "Complete all battle challenges.",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3321460/7dfe8c02c6cb6015df9e46c384cfe998ca9d2ae7.jpg",
             "unlockedAt": "2026-11-10T18:55:37.000Z",
-            "globalPct": 0.7
+            "globalPct": 0.8
         },
         {
             "appId": 3321460,

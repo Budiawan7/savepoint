@@ -201,7 +201,7 @@
             "iconUrl": "f3d0ff9b406e6b6ec83c40922f573627639baaf3.jpg",
             "iconGrayUrl": "772182d9726f2fe7a17c7541ca2a132a76f9ab7e.jpg",
             "hidden": false,
-            "globalPct": 8.2
+            "globalPct": 8.1
         },
         {
             "apiName": "ACHIEVEMENT_113",
@@ -234,7 +234,7 @@
             "iconUrl": "79d4d974569025a64a57ac5ad8f60f2ab028a63a.jpg",
             "iconGrayUrl": "107724c3bea6c151b2ba815fc55a376343c7a8ba.jpg",
             "hidden": false,
-            "globalPct": 74.1
+            "globalPct": 74
         },
         {
             "apiName": "ACHIEVEMENT_121",
@@ -267,7 +267,7 @@
             "iconUrl": "3f8e539215223a3e6062d00eca9b143740855bda.jpg",
             "iconGrayUrl": "1312c80fb8a239f0aa7f70be236dfae8f3ca8222.jpg",
             "hidden": false,
-            "globalPct": 62
+            "globalPct": 61.9
         },
         {
             "apiName": "ACHIEVEMENT_123",
@@ -278,7 +278,7 @@
             "iconUrl": "7336db17a87b9ce87a6d3578e742ae360996a41a.jpg",
             "iconGrayUrl": "0baf60f555095d451e6fb18e145967b8d0478b1c.jpg",
             "hidden": false,
-            "globalPct": 58.3
+            "globalPct": 58.2
         },
         {
             "apiName": "ACHIEVEMENT_129",
@@ -322,7 +322,7 @@
             "iconUrl": "30261b53fe843fcf573d81c540cf4a520733da7a.jpg",
             "iconGrayUrl": "95e425d24b955abc14de2f6ed566806ef57d446f.jpg",
             "hidden": true,
-            "globalPct": 25.2
+            "globalPct": 25.1
         },
         {
             "apiName": "ACHIEVEMENT_96",
@@ -344,7 +344,7 @@
             "iconUrl": "113392897e54b27914ac0bc86cf00300b13261a9.jpg",
             "iconGrayUrl": "bcbfd937ce5b1c0f08a7f26ec900593a010a366d.jpg",
             "hidden": false,
-            "globalPct": 45.3
+            "globalPct": 45.2
         },
         {
             "apiName": "ACHIEVEMENT_134",

@@ -135,7 +135,7 @@
             "iconUrl": "58e163d029e2ca509925984dc4aa043cb11071d6.jpg",
             "iconGrayUrl": "421a77c93086e6f06da1db1ffecf3c7a7d27a9c3.jpg",
             "hidden": true,
-            "globalPct": 48.2
+            "globalPct": 48.3
         },
         {
             "apiName": "Achievement_GOSCC_13",
@@ -212,7 +212,7 @@
             "iconUrl": "0ea3b34353c5a3a09ea579f7a73ebe922d3b0502.jpg",
             "iconGrayUrl": "c2def905a9935b3cd5e8802fd5cd61aec5781792.jpg",
             "hidden": false,
-            "globalPct": 38.5
+            "globalPct": 38.6
         },
         {
             "apiName": "Achievement_GOSCC_20",
@@ -311,7 +311,7 @@
             "iconUrl": "5142dab8b3987cb588cb044868793a3a48595d17.jpg",
             "iconGrayUrl": "33a3953f59a5c5994d2643f33650e82d327e5038.jpg",
             "hidden": false,
-            "globalPct": 37.7
+            "globalPct": 37.8
         },
         {
             "apiName": "Achievement_GOSCC_29",
@@ -466,7 +466,7 @@
             "unlockedAt": "2026-12-30T12:32:17.000Z",
             "iconUrl": "5142dab8b3987cb588cb044868793a3a48595d17.jpg",
             "iconGrayUrl": "33a3953f59a5c5994d2643f33650e82d327e5038.jpg",
-            "globalPct": 37.7
+            "globalPct": 37.8
         },
         {
             "apiName": "Achievement_GOSCC_26",
@@ -484,7 +484,7 @@
             "unlockedAt": "2026-12-29T12:29:51.000Z",
             "iconUrl": "58e163d029e2ca509925984dc4aa043cb11071d6.jpg",
             "iconGrayUrl": "421a77c93086e6f06da1db1ffecf3c7a7d27a9c3.jpg",
-            "globalPct": 48.2
+            "globalPct": 48.3
         },
         {
             "apiName": "Achievement_GOSCC_19",
@@ -493,7 +493,7 @@
             "unlockedAt": "2026-12-29T12:27:21.000Z",
             "iconUrl": "0ea3b34353c5a3a09ea579f7a73ebe922d3b0502.jpg",
             "iconGrayUrl": "c2def905a9935b3cd5e8802fd5cd61aec5781792.jpg",
-            "globalPct": 38.5
+            "globalPct": 38.6
         }
     ]
 }

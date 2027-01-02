@@ -1,12 +1,16 @@
 {
     "metadata": {
-        "generatedAt": "2027-01-01T22:42:19Z",
+        "generatedAt": "2027-01-02T11:24:33Z",
         "year": 2027
     },
     "games": {
         "924970": {
             "name": "Back 4 Blood",
             "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/924970/4a2e853e7098bb0ebe637107e8180084a3117184.jpg"
+        },
+        "3321460": {
+            "name": "Crimson Desert Enhanced",
+            "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/3321460/f260267377759a5fea6b651817c9a413c6b562b0.jpg"
         }
     },
     "sessions": [
@@ -21,6 +25,18 @@
             "end": "2027-01-01T20:09:44Z",
             "gameId": 924970,
             "minutes": 493
+        },
+        {
+            "start": "2027-01-02T08:36:24Z",
+            "end": "2027-01-02T09:11:24Z",
+            "gameId": 3321460,
+            "minutes": 35
+        },
+        {
+            "start": "2027-01-02T09:27:34Z",
+            "end": "2027-01-02T10:57:34Z",
+            "gameId": 924970,
+            "minutes": 90
         }
     ]
 }
